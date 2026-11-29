@@ -2,7 +2,7 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-28T18:30:16.325683+00:00
+Snapshot collected: 2026-11-29T18:53:23.158547+00:00
 Current catalog records: 228
 
 ## Sources and interpretation
@@ -49,19 +49,19 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [PaddlePaddle/PaddleOCR](https://document.kymatalabs.com/p/paddlepaddle-paddleocr/) — OCR Engines
 - [mindee/doctr](https://document.kymatalabs.com/p/mindee-doctr/) — OCR Engines
 - [clusterzx/paperless-ai](https://document.kymatalabs.com/p/clusterzx-paperless-ai/) — OCR Engines
-- [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
 - [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
 - [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
+- [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
 - [FB208/OpenBidKit_Yibiao](https://document.kymatalabs.com/p/fb208-openbidkit-yibiao/) — Document Parsing
-- [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
+- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
+- [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
 - [FengZhenfei/carrel](https://document.kymatalabs.com/p/fengzhenfei-carrel/) — Document Parsing
 - [microsoft/unilm](https://document.kymatalabs.com/p/microsoft-unilm/) — Document Parsing
-- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
-- [YOLOW92/pagesift](https://document.kymatalabs.com/p/yolow92-pagesift/) — OCR Engines
 - [zai-org/GLM-OCR](https://document.kymatalabs.com/p/zai-org-glm-ocr/) — OCR Engines
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
+- [YOLOW92/pagesift](https://document.kymatalabs.com/p/yolow92-pagesift/) — OCR Engines
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
