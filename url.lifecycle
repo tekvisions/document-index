@@ -558,6 +558,29 @@
         }
       ],
       "evidence_sha256": "6ebf0217545aad512fd53038d9a0be243b681800d2bb9226d9649e37bc756af9"
+    },
+    {
+      "slug": "ai-workdeck-aiworkdeck",
+      "entity": "AI-WorkDeck/aiworkdeck",
+      "canonical_url": "https://document.kymatalabs.com/p/ai-workdeck-aiworkdeck/",
+      "repository": "https://github.com/AI-WorkDeck/aiworkdeck",
+      "summary": "The saved 2026-12-04 catalog classified AI-WorkDeck/aiworkdeck under Document Parsing; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Document Parsing work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-04T19:27:51.373204+00:00",
+      "reviewed_on": "2026-12-05",
+      "last_successful_source_commit": "a2d28b1a658eaadd574af5c0932099921e1966ab",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-05 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/AI-WorkDeck/aiworkdeck/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "629d5201ead434106b4c8c6ef33640bf25292044818ed9e4e62ca15775535781",
+          "blob_sha": "61f49d504986af050497cfb3a0dfe6bfcf1fb72d"
+        }
+      ],
+      "evidence_sha256": "629d5201ead434106b4c8c6ef33640bf25292044818ed9e4e62ca15775535781"
     }
   ],
   "retirements": [],

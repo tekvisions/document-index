@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T19:27:51.373204+00:00",
- "count": 227,
+ "generated_at": "2026-12-05T18:58:34.325992+00:00",
+ "count": 226,
  "categories": [
   {
    "name": "Document Parsing",
-   "count": 76
+   "count": 75
   },
   {
    "name": "OCR Engines",
@@ -39,8 +39,8 @@
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
    "owner": "PaddlePaddle",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4",
-   "stars": 93786,
-   "forks": 11754,
+   "stars": 93838,
+   "forks": 11766,
    "open_issues": 301,
    "language": "Python",
    "license": "Apache-2.0",
@@ -73,12 +73,12 @@
    "url": "https://github.com/opendatalab/MinerU",
    "owner": "opendatalab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/97503431?v=4",
-   "stars": 84731,
-   "forks": 6990,
-   "open_issues": 20,
+   "stars": 84764,
+   "forks": 6991,
+   "open_issues": 18,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-04T18:23:58Z",
+   "pushed_at": "2026-12-05T18:21:08Z",
    "created_at": "2024-02-29T08:52:34Z",
    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "topics": [
@@ -110,12 +110,12 @@
    "url": "https://github.com/tesseract-ocr/tesseract",
    "owner": "tesseract-ocr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8401422?v=4",
-   "stars": 77785,
+   "stars": 77796,
    "forks": 10938,
-   "open_issues": 493,
+   "open_issues": 495,
    "language": "C++",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T10:37:17Z",
+   "pushed_at": "2026-12-05T15:11:39Z",
    "created_at": "2014-08-12T18:04:59Z",
    "description": "Tesseract Open Source OCR Engine (main repository)",
    "topics": [
@@ -138,9 +138,9 @@
    "url": "https://github.com/docling-project/docling",
    "owner": "docling-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/188446108?v=4",
-   "stars": 71449,
-   "forks": 5527,
-   "open_issues": 1188,
+   "stars": 71486,
+   "forks": 5534,
+   "open_issues": 1207,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-04T16:23:28Z",
@@ -164,7 +164,7 @@
     "xlsx"
    ],
    "category": "Document Parsing",
-   "momentum": 86,
+   "momentum": 85,
    "rank": 4
   },
   {
@@ -174,12 +174,12 @@
    "url": "https://github.com/datalab-to/marker",
    "owner": "datalab-to",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176631703?v=4",
-   "stars": 41186,
-   "forks": 2985,
-   "open_issues": 95,
+   "stars": 41189,
+   "forks": 2987,
+   "open_issues": 96,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T02:08:06Z",
+   "pushed_at": "2026-12-04T22:00:19Z",
    "created_at": "2023-10-30T20:14:08Z",
    "description": "Convert PDF to markdown + JSON quickly with high accuracy",
    "topics": [
@@ -210,12 +210,12 @@
    "url": "https://github.com/ocrmypdf/OCRmyPDF",
    "owner": "ocrmypdf",
    "owner_avatar": "https://avatars.githubusercontent.com/u/96028099?v=4",
-   "stars": 35468,
-   "forks": 2472,
-   "open_issues": 69,
+   "stars": 35469,
+   "forks": 2476,
+   "open_issues": 71,
    "language": "Python",
    "license": "MPL-2.0",
-   "pushed_at": "2026-12-02T21:37:06Z",
+   "pushed_at": "2026-12-05T17:50:49Z",
    "created_at": "2013-12-20T08:26:28Z",
    "description": "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched",
    "topics": [
@@ -236,8 +236,8 @@
    "url": "https://github.com/baidu/Unlimited-OCR",
    "owner": "baidu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13245940?v=4",
-   "stars": 33113,
-   "forks": 3572,
+   "stars": 33182,
+   "forks": 3585,
    "open_issues": 99,
    "language": "Python",
    "license": "MIT",
@@ -246,7 +246,7 @@
    "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
    "topics": [],
    "category": "OCR Engines",
-   "momentum": 82,
+   "momentum": 81,
    "rank": 7
   },
   {
@@ -256,8 +256,8 @@
    "url": "https://github.com/opendataloader-project/opendataloader-pdf",
    "owner": "opendataloader-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211280852?v=4",
-   "stars": 30386,
-   "forks": 2899,
+   "stars": 30381,
+   "forks": 2898,
    "open_issues": 18,
    "language": "Java",
    "license": "Apache-2.0",
@@ -297,12 +297,12 @@
    "url": "https://github.com/datalab-to/surya",
    "owner": "datalab-to",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176631703?v=4",
-   "stars": 21646,
-   "forks": 1572,
-   "open_issues": 9,
+   "stars": 21654,
+   "forks": 1575,
+   "open_issues": 6,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T04:33:14Z",
+   "pushed_at": "2026-12-04T23:13:46Z",
    "created_at": "2024-01-10T05:17:42Z",
    "description": "OCR, layout analysis, reading order, table recognition in 90+ languages",
    "topics": [
@@ -330,9 +330,9 @@
    "url": "https://github.com/firecrawl/pdf-inspector",
    "owner": "firecrawl",
    "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
-   "stars": 20202,
-   "forks": 1392,
-   "open_issues": 290,
+   "stars": 20219,
+   "forks": 1394,
+   "open_issues": 291,
    "language": "Rust",
    "license": "MIT",
    "pushed_at": "2026-12-03T08:00:35Z",
@@ -355,15 +355,56 @@
    "rank": 10
   },
   {
+   "name": "SurfSense",
+   "full_name": "MODSetter/SurfSense",
+   "slug": "modsetter-surfsense",
+   "url": "https://github.com/MODSetter/SurfSense",
+   "owner": "MODSetter",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/122026167?v=4",
+   "stars": 17362,
+   "forks": 1715,
+   "open_issues": 84,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-05T07:20:04Z",
+   "created_at": "2024-07-30T23:00:09Z",
+   "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+   "topics": [
+    "air-gapped",
+    "document-ai",
+    "electron",
+    "flashcards",
+    "legal-ai",
+    "local-ai",
+    "local-first",
+    "local-llm",
+    "mcp",
+    "mcp-server",
+    "notebooklm",
+    "notebooklm-alternative",
+    "notebooklm-mcp",
+    "offline",
+    "ollama",
+    "privacy",
+    "private-ai",
+    "rag",
+    "self-hosted",
+    "self-hosted-ai"
+   ],
+   "category": "Document Parsing",
+   "momentum": 79,
+   "rank": 11
+  },
+  {
    "name": "EasyOCR",
    "full_name": "JaidedAI/EasyOCR",
    "slug": "jaidedai-easyocr",
    "url": "https://github.com/JaidedAI/EasyOCR",
    "owner": "JaidedAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/61448029?v=4",
-   "stars": 30194,
-   "forks": 3633,
-   "open_issues": 548,
+   "stars": 30195,
+   "forks": 3634,
+   "open_issues": 550,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-13T00:06:56Z",
@@ -388,7 +429,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 78,
-   "rank": 11
+   "rank": 12
   },
   {
    "name": "unstructured",
@@ -397,12 +438,12 @@
    "url": "https://github.com/Unstructured-IO/unstructured",
    "owner": "Unstructured-IO",
    "owner_avatar": "https://avatars.githubusercontent.com/u/108372208?v=4",
-   "stars": 15817,
-   "forks": 1418,
-   "open_issues": 479,
+   "stars": 15819,
+   "forks": 1420,
+   "open_issues": 478,
    "language": "HTML",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T19:04:35Z",
+   "pushed_at": "2026-12-05T07:34:32Z",
    "created_at": "2022-09-26T21:53:41Z",
    "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
    "topics": [
@@ -429,7 +470,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 78,
-   "rank": 12
+   "rank": 13
   },
   {
    "name": "liteparse",
@@ -438,12 +479,12 @@
    "url": "https://github.com/run-llama/liteparse",
    "owner": "run-llama",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
-   "stars": 13607,
-   "forks": 967,
-   "open_issues": 92,
+   "stars": 13613,
+   "forks": 968,
+   "open_issues": 94,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T19:23:12Z",
+   "pushed_at": "2026-12-04T19:52:43Z",
    "created_at": "2026-02-09T22:16:30Z",
    "description": "A fast, helpful, and open-source document parser",
    "topics": [
@@ -457,47 +498,6 @@
    ],
    "category": "Document Parsing",
    "momentum": 78,
-   "rank": 13
-  },
-  {
-   "name": "SurfSense",
-   "full_name": "MODSetter/SurfSense",
-   "slug": "modsetter-surfsense",
-   "url": "https://github.com/MODSetter/SurfSense",
-   "owner": "MODSetter",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/122026167?v=4",
-   "stars": 17330,
-   "forks": 1714,
-   "open_issues": 92,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-26T23:30:34Z",
-   "created_at": "2024-07-30T23:00:09Z",
-   "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
-   "topics": [
-    "air-gapped",
-    "document-ai",
-    "electron",
-    "flashcards",
-    "legal-ai",
-    "local-ai",
-    "local-first",
-    "local-llm",
-    "mcp",
-    "mcp-server",
-    "notebooklm",
-    "notebooklm-alternative",
-    "notebooklm-mcp",
-    "offline",
-    "ollama",
-    "privacy",
-    "private-ai",
-    "rag",
-    "self-hosted",
-    "self-hosted-ai"
-   ],
-   "category": "Document Parsing",
-   "momentum": 77,
    "rank": 14
   },
   {
@@ -507,12 +507,12 @@
    "url": "https://github.com/datalab-to/chandra",
    "owner": "datalab-to",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176631703?v=4",
-   "stars": 12797,
-   "forks": 1273,
+   "stars": 12798,
+   "forks": 1275,
    "open_issues": 10,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T01:50:14Z",
+   "pushed_at": "2026-12-04T22:00:25Z",
    "created_at": "2025-10-08T21:34:16Z",
    "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
    "topics": [
@@ -542,8 +542,8 @@
    "url": "https://github.com/pymupdf/PyMuPDF",
    "owner": "pymupdf",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48152365?v=4",
-   "stars": 11249,
-   "forks": 860,
+   "stars": 11254,
+   "forks": 859,
    "open_issues": 83,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -579,12 +579,12 @@
    "url": "https://github.com/anbeime/skill",
    "owner": "anbeime",
    "owner_avatar": "https://avatars.githubusercontent.com/u/52991404?v=4",
-   "stars": 10198,
-   "forks": 898,
+   "stars": 10231,
+   "forks": 900,
    "open_issues": 46,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-04T02:14:42Z",
+   "pushed_at": "2026-12-05T02:12:19Z",
    "created_at": "2026-02-02T09:12:57Z",
    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
    "topics": [
@@ -616,9 +616,9 @@
    "url": "https://github.com/YaoFANGUK/video-subtitle-extractor",
    "owner": "YaoFANGUK",
    "owner_avatar": "https://avatars.githubusercontent.com/u/50165320?v=4",
-   "stars": 9783,
-   "forks": 991,
-   "open_issues": 276,
+   "stars": 9785,
+   "forks": 992,
+   "open_issues": 277,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-04T02:40:45Z",
@@ -645,12 +645,12 @@
    "url": "https://github.com/xberg-io/xberg",
    "owner": "xberg-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/241328462?v=4",
-   "stars": 9657,
-   "forks": 627,
-   "open_issues": 59,
+   "stars": 9660,
+   "forks": 628,
+   "open_issues": 55,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-04T19:21:12Z",
+   "pushed_at": "2026-12-05T18:27:00Z",
    "created_at": "2025-01-31T21:50:02Z",
    "description": "The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.",
    "topics": [
@@ -686,12 +686,12 @@
    "url": "https://github.com/RapidAI/RapidOCR",
    "owner": "RapidAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/87350760?v=4",
-   "stars": 8709,
+   "stars": 8716,
    "forks": 789,
-   "open_issues": 36,
+   "open_issues": 30,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T12:05:20Z",
+   "pushed_at": "2026-12-05T13:35:04Z",
    "created_at": "2021-01-04T08:02:09Z",
    "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
    "topics": [
@@ -719,7 +719,7 @@
    "url": "https://github.com/datalab-to/indra",
    "owner": "datalab-to",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176631703?v=4",
-   "stars": 2075,
+   "stars": 2093,
    "forks": 215,
    "open_issues": 17,
    "language": "Python",
@@ -746,8 +746,8 @@
    "url": "https://github.com/CVHub520/X-AnyLabeling",
    "owner": "CVHub520",
    "owner_avatar": "https://avatars.githubusercontent.com/u/72010077?v=4",
-   "stars": 11098,
-   "forks": 1234,
+   "stars": 11104,
+   "forks": 1236,
    "open_issues": 10,
    "language": "Python",
    "license": "GPL-3.0",
@@ -787,8 +787,8 @@
    "url": "https://github.com/jev-chat/jev-chat-jarvis",
    "owner": "jev-chat",
    "owner_avatar": "https://avatars.githubusercontent.com/u/332283779?v=4",
-   "stars": 8591,
-   "forks": 1359,
+   "stars": 8597,
+   "forks": 1358,
    "open_issues": 34,
    "language": "Kotlin",
    "license": "MIT",
@@ -822,7 +822,7 @@
    "open_issues": 125,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-04T15:41:22Z",
+   "pushed_at": "2026-12-05T11:16:25Z",
    "created_at": "2024-02-21T10:34:33Z",
    "description": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows",
    "topics": [
@@ -850,9 +850,9 @@
    "url": "https://github.com/jsvine/pdfplumber",
    "owner": "jsvine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/534702?v=4",
-   "stars": 10952,
-   "forks": 963,
-   "open_issues": 148,
+   "stars": 10955,
+   "forks": 964,
+   "open_issues": 150,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-21T02:32:23Z",
@@ -876,10 +876,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/68231970?v=4",
    "stars": 6449,
    "forks": 701,
-   "open_issues": 20,
+   "open_issues": 14,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T10:30:05Z",
+   "pushed_at": "2026-12-05T18:57:08Z",
    "created_at": "2021-01-08T16:05:12Z",
    "description": "docTR (Document Text Recognition) - a seamless, high-performing & accessible library for OCR-related tasks powered by Deep Learning. Ongoing development and maintenance by t2k.",
    "topics": [
@@ -905,12 +905,12 @@
    "url": "https://github.com/clusterzx/paperless-ai",
    "owner": "clusterzx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32274973?v=4",
-   "stars": 6208,
-   "forks": 343,
-   "open_issues": 7,
+   "stars": 6211,
+   "forks": 344,
+   "open_issues": 12,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-04T12:30:03Z",
+   "pushed_at": "2026-12-05T18:29:59Z",
    "created_at": "2024-12-01T16:41:07Z",
    "description": "AI companion for Paperless-ngx OR it's own document managment system: automatically titles, tags and files your documents, reads bad scans with local OCR (PaddleOCR, CPU/GPU) and answers questions about your whole archive with cited sources. Works with OpenAI, Claude, Ollama (fully local), Azure and any OpenAI-compatible API.",
    "topics": [
@@ -933,8 +933,8 @@
    "url": "https://github.com/SoMarkAI/OXR",
    "owner": "SoMarkAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/250654786?v=4",
-   "stars": 4429,
-   "forks": 308,
+   "stars": 4437,
+   "forks": 309,
    "open_issues": 32,
    "language": "Python",
    "license": "NOASSERTION",
@@ -951,7 +951,7 @@
     "vlm-ocr"
    ],
    "category": "Document Parsing",
-   "momentum": 74,
+   "momentum": 73,
    "rank": 28
   },
   {
@@ -981,8 +981,8 @@
    "url": "https://github.com/liustack/modlens",
    "owner": "liustack",
    "owner_avatar": "https://avatars.githubusercontent.com/u/83945823?v=4",
-   "stars": 5147,
-   "forks": 158,
+   "stars": 5153,
+   "forks": 160,
    "open_issues": 3,
    "language": "TypeScript",
    "license": "MIT",
@@ -1016,13 +1016,49 @@
    "rank": 30
   },
   {
+   "name": "deepdoctection",
+   "full_name": "deepdoctection/deepdoctection",
+   "slug": "deepdoctection-deepdoctection",
+   "url": "https://github.com/deepdoctection/deepdoctection",
+   "owner": "deepdoctection",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/93912194?v=4",
+   "stars": 3279,
+   "forks": 206,
+   "open_issues": 11,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-05T18:44:51Z",
+   "created_at": "2021-12-09T06:43:29Z",
+   "description": "A Repo For Document AI",
+   "topics": [
+    "document-ai",
+    "document-image-analysis",
+    "document-layout-analysis",
+    "document-parser",
+    "document-understanding",
+    "layoutlm",
+    "nlp",
+    "ocr",
+    "publaynet",
+    "pubtabnet",
+    "python",
+    "pytorch",
+    "table-detection",
+    "table-recognition",
+    "tensorflow"
+   ],
+   "category": "Document Parsing",
+   "momentum": 71,
+   "rank": 31
+  },
+  {
    "name": "flyingmouse-format",
    "full_name": "LaoFeng-mouse/flyingmouse-format",
    "slug": "laofeng-mouse-flyingmouse-format",
    "url": "https://github.com/LaoFeng-mouse/flyingmouse-format",
    "owner": "LaoFeng-mouse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/273417284?v=4",
-   "stars": 7450,
+   "stars": 7455,
    "forks": 577,
    "open_issues": 68,
    "language": "JavaScript",
@@ -1044,7 +1080,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 70,
-   "rank": 31
+   "rank": 32
   },
   {
    "name": "OpenBidKit_Yibiao",
@@ -1053,8 +1089,8 @@
    "url": "https://github.com/FB208/OpenBidKit_Yibiao",
    "owner": "FB208",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8197476?v=4",
-   "stars": 3432,
-   "forks": 898,
+   "stars": 3435,
+   "forks": 900,
    "open_issues": 50,
    "language": "JavaScript",
    "license": "AGPL-3.0",
@@ -1082,42 +1118,6 @@
    ],
    "category": "Document Parsing",
    "momentum": 70,
-   "rank": 32
-  },
-  {
-   "name": "deepdoctection",
-   "full_name": "deepdoctection/deepdoctection",
-   "slug": "deepdoctection-deepdoctection",
-   "url": "https://github.com/deepdoctection/deepdoctection",
-   "owner": "deepdoctection",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/93912194?v=4",
-   "stars": 3278,
-   "forks": 205,
-   "open_issues": 10,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-29T16:01:50Z",
-   "created_at": "2021-12-09T06:43:29Z",
-   "description": "A Repo For Document AI",
-   "topics": [
-    "document-ai",
-    "document-image-analysis",
-    "document-layout-analysis",
-    "document-parser",
-    "document-understanding",
-    "layoutlm",
-    "nlp",
-    "ocr",
-    "publaynet",
-    "pubtabnet",
-    "python",
-    "pytorch",
-    "table-detection",
-    "table-recognition",
-    "tensorflow"
-   ],
-   "category": "Document Parsing",
-   "momentum": 70,
    "rank": 33
   },
   {
@@ -1127,12 +1127,12 @@
    "url": "https://github.com/UglyToad/PdfPig",
    "owner": "UglyToad",
    "owner_avatar": "https://avatars.githubusercontent.com/u/11859517?v=4",
-   "stars": 2638,
-   "forks": 353,
-   "open_issues": 42,
+   "stars": 2640,
+   "forks": 354,
+   "open_issues": 33,
    "language": "C#",
    "license": "Apache-2.0",
-   "pushed_at": "2026-11-29T22:39:47Z",
+   "pushed_at": "2026-12-05T18:18:40Z",
    "created_at": "2017-11-09T19:15:21Z",
    "description": "Read and extract text and other content from PDFs in C# (port of PDFBox)",
    "topics": [
@@ -1152,8 +1152,42 @@
     "pdfbox"
    ],
    "category": "PDF Extraction",
-   "momentum": 69,
+   "momentum": 70,
    "rank": 34
+  },
+  {
+   "name": "carrel",
+   "full_name": "FengZhenfei/carrel",
+   "slug": "fengzhenfei-carrel",
+   "url": "https://github.com/FengZhenfei/carrel",
+   "owner": "FengZhenfei",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/216586635?v=4",
+   "stars": 770,
+   "forks": 19,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-05T16:51:44Z",
+   "created_at": "2026-09-28T11:13:02Z",
+   "description": "Ontology-Augmented Generation for AI agents.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "dgx-spark",
+    "document-parsing",
+    "icloud-sync",
+    "knowledge-graph",
+    "mineru",
+    "neo4j",
+    "ontology",
+    "opensearch",
+    "qdrant",
+    "rag",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Document Parsing",
+   "momentum": 70,
+   "rank": 35
   },
   {
    "name": "llama_cloud_services",
@@ -1190,7 +1224,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 68,
-   "rank": 35
+   "rank": 36
   },
   {
    "name": "contextgem",
@@ -1199,7 +1233,7 @@
    "url": "https://github.com/shcherbak-ai/contextgem",
    "owner": "shcherbak-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/173106990?v=4",
-   "stars": 2102,
+   "stars": 2103,
    "forks": 191,
    "open_issues": 0,
    "language": "Python",
@@ -1231,7 +1265,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 68,
-   "rank": 36
+   "rank": 37
   },
   {
    "name": "semtools",
@@ -1242,10 +1276,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
    "stars": 1892,
    "forks": 145,
-   "open_issues": 8,
+   "open_issues": 9,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-04T14:52:17Z",
+   "pushed_at": "2026-12-05T03:51:00Z",
    "created_at": "2025-08-23T21:56:09Z",
    "description": "Semantic search and document parsing tools for the command line",
    "topics": [
@@ -1260,82 +1294,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 68,
-   "rank": 37
-  },
-  {
-   "name": "carrel",
-   "full_name": "FengZhenfei/carrel",
-   "slug": "fengzhenfei-carrel",
-   "url": "https://github.com/FengZhenfei/carrel",
-   "owner": "FengZhenfei",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/216586635?v=4",
-   "stars": 794,
-   "forks": 19,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-22T16:30:07Z",
-   "created_at": "2026-09-28T11:13:02Z",
-   "description": "Ontology-Augmented Generation for AI agents.",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "dgx-spark",
-    "document-parsing",
-    "icloud-sync",
-    "knowledge-graph",
-    "mineru",
-    "neo4j",
-    "ontology",
-    "opensearch",
-    "qdrant",
-    "rag",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Document Parsing",
-   "momentum": 68,
    "rank": 38
-  },
-  {
-   "name": "pagesift",
-   "full_name": "YOLOW92/pagesift",
-   "slug": "yolow92-pagesift",
-   "url": "https://github.com/YOLOW92/pagesift",
-   "owner": "YOLOW92",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/271869456?v=4",
-   "stars": 321,
-   "forks": 37,
-   "open_issues": 1,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T11:28:18Z",
-   "created_at": "2026-10-20T17:30:59Z",
-   "description": "Local-first web & document ingestion engine in Rust — adaptive standalone/server/Docker-swarm deployment, HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context.",
-   "topics": [
-    "ai-agents",
-    "browser-automation",
-    "crawl4ai-alternative",
-    "data-extraction",
-    "document-parsing",
-    "firecrawl",
-    "firecrawl-alternative",
-    "html-to-markdown",
-    "jina-reader",
-    "llm",
-    "markdown",
-    "mcp",
-    "mcp-server",
-    "ocr",
-    "pdf-extraction",
-    "rag",
-    "rust",
-    "self-hosted",
-    "web-crawler",
-    "web-scraping"
-   ],
-   "category": "OCR Engines",
-   "momentum": 68,
-   "rank": 39
   },
   {
    "name": "unilm",
@@ -1344,7 +1303,7 @@
    "url": "https://github.com/microsoft/unilm",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 22254,
+   "stars": 22256,
    "forks": 2702,
    "open_issues": 692,
    "language": "Python",
@@ -1376,6 +1335,47 @@
    ],
    "category": "Document Parsing",
    "momentum": 67,
+   "rank": 39
+  },
+  {
+   "name": "pagesift",
+   "full_name": "YOLOW92/pagesift",
+   "slug": "yolow92-pagesift",
+   "url": "https://github.com/YOLOW92/pagesift",
+   "owner": "YOLOW92",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/271869456?v=4",
+   "stars": 322,
+   "forks": 37,
+   "open_issues": 1,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-03T11:28:18Z",
+   "created_at": "2026-10-20T17:30:59Z",
+   "description": "Local-first web & document ingestion engine in Rust — adaptive standalone/server/Docker-swarm deployment, HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context.",
+   "topics": [
+    "ai-agents",
+    "browser-automation",
+    "crawl4ai-alternative",
+    "data-extraction",
+    "document-parsing",
+    "firecrawl",
+    "firecrawl-alternative",
+    "html-to-markdown",
+    "jina-reader",
+    "llm",
+    "markdown",
+    "mcp",
+    "mcp-server",
+    "ocr",
+    "pdf-extraction",
+    "rag",
+    "rust",
+    "self-hosted",
+    "web-crawler",
+    "web-scraping"
+   ],
+   "category": "OCR Engines",
+   "momentum": 67,
    "rank": 40
   },
   {
@@ -1385,7 +1385,7 @@
    "url": "https://github.com/zai-org/GLM-OCR",
    "owner": "zai-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/223098841?v=4",
-   "stars": 7622,
+   "stars": 7623,
    "forks": 681,
    "open_issues": 78,
    "language": "Python",
@@ -1414,7 +1414,7 @@
    "open_issues": 0,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-04T07:52:27Z",
+   "pushed_at": "2026-12-05T18:11:49Z",
    "created_at": "2023-08-11T21:01:06Z",
    "description": "📄 PDF extraction and rendering across all JavaScript runtimes",
    "topics": [
@@ -1433,7 +1433,7 @@
    "url": "https://github.com/mittagessen/kraken",
    "owner": "mittagessen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3780295?v=4",
-   "stars": 1121,
+   "stars": 1122,
    "forks": 178,
    "open_issues": 19,
    "language": "Python",
@@ -1463,7 +1463,7 @@
    "url": "https://github.com/kotaro-kinoshita/yomitoku",
    "owner": "kotaro-kinoshita",
    "owner_avatar": "https://avatars.githubusercontent.com/u/114294784?v=4",
-   "stars": 1719,
+   "stars": 1718,
    "forks": 68,
    "open_issues": 13,
    "language": "Python",
@@ -1491,7 +1491,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/1532172?v=4",
    "stars": 1223,
    "forks": 156,
-   "open_issues": 268,
+   "open_issues": 272,
    "language": "Rust",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-01T02:43:55Z",
@@ -1562,7 +1562,7 @@
    "url": "https://github.com/axelered/papyrus",
    "owner": "axelered",
    "owner_avatar": "https://avatars.githubusercontent.com/u/115670763?v=4",
-   "stars": 105,
+   "stars": 106,
    "forks": 2,
    "open_issues": 1,
    "language": "Python",
@@ -1598,7 +1598,7 @@
    "open_issues": 0,
    "language": "HTML",
    "license": "MIT",
-   "pushed_at": "2026-12-04T17:29:59Z",
+   "pushed_at": "2026-12-05T17:34:34Z",
    "created_at": "2026-11-10T19:56:48Z",
    "description": "Extract PST 2 PDF: Windows Utility for Batch PST-to-PDF Conversion",
    "topics": [
@@ -1636,6 +1636,61 @@
    "rank": 49
   },
   {
+   "name": "ade-cli",
+   "full_name": "landing-ai/ade-cli",
+   "slug": "landing-ai-ade-cli",
+   "url": "https://github.com/landing-ai/ade-cli",
+   "owner": "landing-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/34525670?v=4",
+   "stars": 2431,
+   "forks": 256,
+   "open_issues": 14,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-30T20:47:49Z",
+   "created_at": "2025-03-12T23:10:57Z",
+   "description": "The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents and extract schema-shaped data from your terminal",
+   "topics": [
+    "agentic-document-extraction",
+    "cli",
+    "document-extraction",
+    "document-parsing",
+    "ocr",
+    "pdf"
+   ],
+   "category": "Document Parsing",
+   "momentum": 63,
+   "rank": 50
+  },
+  {
+   "name": "pytr",
+   "full_name": "pytr-org/pytr",
+   "slug": "pytr-org-pytr",
+   "url": "https://github.com/pytr-org/pytr",
+   "owner": "pytr-org",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/172885531?v=4",
+   "stars": 834,
+   "forks": 170,
+   "open_issues": 44,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-25T20:53:04Z",
+   "created_at": "2020-12-23T12:38:31Z",
+   "description": "Use TradeRepublic in terminal and mass download all documents",
+   "topics": [
+    "finance",
+    "pdf-extraction",
+    "portfolio",
+    "portfolio-performance",
+    "terminal-app",
+    "traderepublic",
+    "traderepublic-statements"
+   ],
+   "category": "Document Parsing",
+   "momentum": 63,
+   "rank": 51
+  },
+  {
    "name": "dedoc",
    "full_name": "ispras/dedoc",
    "slug": "ispras-dedoc",
@@ -1671,61 +1726,6 @@
     "txt"
    ],
    "category": "PDF Extraction",
-   "momentum": 64,
-   "rank": 50
-  },
-  {
-   "name": "ade-cli",
-   "full_name": "landing-ai/ade-cli",
-   "slug": "landing-ai-ade-cli",
-   "url": "https://github.com/landing-ai/ade-cli",
-   "owner": "landing-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/34525670?v=4",
-   "stars": 2431,
-   "forks": 256,
-   "open_issues": 14,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-10-30T20:47:49Z",
-   "created_at": "2025-03-12T23:10:57Z",
-   "description": "The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents and extract schema-shaped data from your terminal",
-   "topics": [
-    "agentic-document-extraction",
-    "cli",
-    "document-extraction",
-    "document-parsing",
-    "ocr",
-    "pdf"
-   ],
-   "category": "Document Parsing",
-   "momentum": 63,
-   "rank": 51
-  },
-  {
-   "name": "pytr",
-   "full_name": "pytr-org/pytr",
-   "slug": "pytr-org-pytr",
-   "url": "https://github.com/pytr-org/pytr",
-   "owner": "pytr-org",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/172885531?v=4",
-   "stars": 833,
-   "forks": 169,
-   "open_issues": 43,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-25T20:53:04Z",
-   "created_at": "2020-12-23T12:38:31Z",
-   "description": "Use TradeRepublic in terminal and mass download all documents",
-   "topics": [
-    "finance",
-    "pdf-extraction",
-    "portfolio",
-    "portfolio-performance",
-    "terminal-app",
-    "traderepublic",
-    "traderepublic-statements"
-   ],
-   "category": "Document Parsing",
    "momentum": 63,
    "rank": 52
   },
@@ -1736,7 +1736,7 @@
    "url": "https://github.com/skygazer42/MimirQ",
    "owner": "skygazer42",
    "owner_avatar": "https://avatars.githubusercontent.com/u/103022245?v=4",
-   "stars": 626,
+   "stars": 627,
    "forks": 112,
    "open_issues": 8,
    "language": "Python",
@@ -1772,12 +1772,12 @@
    "url": "https://github.com/hyeonsang010716/OpenDocKit",
    "owner": "hyeonsang010716",
    "owner_avatar": "https://avatars.githubusercontent.com/u/67507183?v=4",
-   "stars": 71,
-   "forks": 9,
-   "open_issues": 0,
+   "stars": 72,
+   "forks": 10,
+   "open_issues": 3,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-04T17:49:45Z",
+   "pushed_at": "2026-12-05T18:29:03Z",
    "created_at": "2026-11-11T23:46:26Z",
    "description": "Convert PDF, Office, HWP/HWPX, OpenDocument, RTF, EPUB, HTML, email and images into clean, LLM-ready Markdown.",
    "topics": [
@@ -1838,7 +1838,7 @@
    "url": "https://github.com/ExtractPDF4J/ExtractPDF4J",
    "owner": "ExtractPDF4J",
    "owner_avatar": "https://avatars.githubusercontent.com/u/228613449?v=4",
-   "stars": 487,
+   "stars": 488,
    "forks": 36,
    "open_issues": 56,
    "language": "Java",
@@ -1891,6 +1891,52 @@
    "rank": 57
   },
   {
+   "name": "pdf-document-layout-analysis",
+   "full_name": "huridocs/pdf-document-layout-analysis",
+   "slug": "huridocs-pdf-document-layout-analysis",
+   "url": "https://github.com/huridocs/pdf-document-layout-analysis",
+   "owner": "huridocs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1623940?v=4",
+   "stars": 1367,
+   "forks": 148,
+   "open_issues": 14,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-29T17:18:34Z",
+   "created_at": "2024-05-06T09:36:50Z",
+   "description": "A Docker-powered service for PDF document layout analysis. This service provides a powerful and flexible PDF analysis service. The service allows for the segmentation and classification of different parts of PDF pages, identifying the elements such as texts, titles, pictures, tables and so on.",
+   "topics": [],
+   "category": "Layout & Structure",
+   "momentum": 60,
+   "rank": 58
+  },
+  {
+   "name": "scribe.js",
+   "full_name": "scribeocr/scribe.js",
+   "slug": "scribeocr-scribe-js",
+   "url": "https://github.com/scribeocr/scribe.js",
+   "owner": "scribeocr",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/106446461?v=4",
+   "stars": 328,
+   "forks": 22,
+   "open_issues": 24,
+   "language": "JavaScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-05T18:47:43Z",
+   "created_at": "2024-08-15T06:41:32Z",
+   "description": "JavaScript OCR and text extraction for images and PDFs.",
+   "topics": [
+    "javascript",
+    "mcp",
+    "ocr",
+    "tesseract",
+    "webassembly"
+   ],
+   "category": "OCR Engines",
+   "momentum": 60,
+   "rank": 59
+  },
+  {
    "name": "py-idp",
    "full_name": "rollroyces/py-idp",
    "slug": "rollroyces-py-idp",
@@ -1920,52 +1966,6 @@
     "pydantic",
     "qwen",
     "rag"
-   ],
-   "category": "OCR Engines",
-   "momentum": 61,
-   "rank": 58
-  },
-  {
-   "name": "pdf-document-layout-analysis",
-   "full_name": "huridocs/pdf-document-layout-analysis",
-   "slug": "huridocs-pdf-document-layout-analysis",
-   "url": "https://github.com/huridocs/pdf-document-layout-analysis",
-   "owner": "huridocs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1623940?v=4",
-   "stars": 1367,
-   "forks": 147,
-   "open_issues": 14,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-10-29T17:18:34Z",
-   "created_at": "2024-05-06T09:36:50Z",
-   "description": "A Docker-powered service for PDF document layout analysis. This service provides a powerful and flexible PDF analysis service. The service allows for the segmentation and classification of different parts of PDF pages, identifying the elements such as texts, titles, pictures, tables and so on.",
-   "topics": [],
-   "category": "Layout & Structure",
-   "momentum": 60,
-   "rank": 59
-  },
-  {
-   "name": "scribe.js",
-   "full_name": "scribeocr/scribe.js",
-   "slug": "scribeocr-scribe-js",
-   "url": "https://github.com/scribeocr/scribe.js",
-   "owner": "scribeocr",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/106446461?v=4",
-   "stars": 328,
-   "forks": 22,
-   "open_issues": 24,
-   "language": "JavaScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-04T08:44:06Z",
-   "created_at": "2024-08-15T06:41:32Z",
-   "description": "JavaScript OCR and text extraction for images and PDFs.",
-   "topics": [
-    "javascript",
-    "mcp",
-    "ocr",
-    "tesseract",
-    "webassembly"
    ],
    "category": "OCR Engines",
    "momentum": 60,
@@ -2076,86 +2076,18 @@
    "url": "https://github.com/GreatV/oar-ocr",
    "owner": "GreatV",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17264618?v=4",
-   "stars": 221,
+   "stars": 223,
    "forks": 36,
-   "open_issues": 2,
+   "open_issues": 1,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T16:35:29Z",
+   "pushed_at": "2026-12-05T06:07:23Z",
    "created_at": "2025-07-31T06:51:21Z",
    "description": "A native Rust toolkit for OCR, document layout analysis, and vision-language document understanding.",
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 58,
    "rank": 64
-  },
-  {
-   "name": "LAREX",
-   "full_name": "OCR4all/LAREX",
-   "slug": "ocr4all-larex",
-   "url": "https://github.com/OCR4all/LAREX",
-   "owner": "OCR4all",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/46958183?v=4",
-   "stars": 203,
-   "forks": 32,
-   "open_issues": 4,
-   "language": "Java",
-   "license": "MIT",
-   "pushed_at": "2026-12-04T14:26:15Z",
-   "created_at": "2017-01-03T15:33:39Z",
-   "description": "Collaborative platform for layout annotation, transcription correction and ground-truth creation, with Actions for automatic processing, training and evaluation.",
-   "topics": [
-    "annotation",
-    "ground-truth",
-    "htr",
-    "layout-analysis",
-    "ocr",
-    "page-xml",
-    "transcription"
-   ],
-   "category": "Document Parsing",
-   "momentum": 58,
-   "rank": 65
-  },
-  {
-   "name": "signaturepdf",
-   "full_name": "24eme/signaturepdf",
-   "slug": "24eme-signaturepdf",
-   "url": "https://github.com/24eme/signaturepdf",
-   "owner": "24eme",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/11614437?v=4",
-   "stars": 838,
-   "forks": 112,
-   "open_issues": 73,
-   "language": "JavaScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-10-22T08:03:41Z",
-   "created_at": "2021-05-03T22:31:55Z",
-   "description": "Free open-source web software for signing PDF (alone or with others) and also organize pages, edit metadata and compress pdf",
-   "topics": [
-    "js",
-    "pdf",
-    "pdf-compression",
-    "pdf-compressor",
-    "pdf-editor",
-    "pdf-extraction",
-    "pdf-format",
-    "pdf-manipulation",
-    "pdf-merge",
-    "pdf-merger",
-    "pdf-meta-editor",
-    "pdf-metadata",
-    "pdf-rotate",
-    "pdf-sign",
-    "pdf-signature",
-    "pdf-signer",
-    "pdf-tools",
-    "php",
-    "signature"
-   ],
-   "category": "PDF Extraction",
-   "momentum": 57,
-   "rank": 66
   },
   {
    "name": "document-ai-samples",
@@ -2182,7 +2114,35 @@
    ],
    "category": "Document Parsing",
    "momentum": 57,
-   "rank": 67
+   "rank": 65
+  },
+  {
+   "name": "LAREX",
+   "full_name": "OCR4all/LAREX",
+   "slug": "ocr4all-larex",
+   "url": "https://github.com/OCR4all/LAREX",
+   "owner": "OCR4all",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/46958183?v=4",
+   "stars": 203,
+   "forks": 32,
+   "open_issues": 4,
+   "language": "Java",
+   "license": "MIT",
+   "pushed_at": "2026-12-04T14:26:15Z",
+   "created_at": "2017-01-03T15:33:39Z",
+   "description": "Collaborative platform for layout annotation, transcription correction and ground-truth creation, with Actions for automatic processing, training and evaluation.",
+   "topics": [
+    "annotation",
+    "ground-truth",
+    "htr",
+    "layout-analysis",
+    "ocr",
+    "page-xml",
+    "transcription"
+   ],
+   "category": "Document Parsing",
+   "momentum": 57,
+   "rank": 66
   },
   {
    "name": "oxidizePdf",
@@ -2193,10 +2153,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/168825386?v=4",
    "stars": 199,
    "forks": 29,
-   "open_issues": 6,
+   "open_issues": 7,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-04T14:57:59Z",
+   "pushed_at": "2026-12-05T12:13:46Z",
    "created_at": "2025-07-07T20:26:20Z",
    "description": "Pure Rust PDF library for AI/RAG: structure-aware chunking, no ML, no C deps.",
    "topics": [
@@ -2223,47 +2183,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 57,
-   "rank": 68
-  },
-  {
-   "name": "aiworkdeck",
-   "full_name": "AI-WorkDeck/aiworkdeck",
-   "slug": "ai-workdeck-aiworkdeck",
-   "url": "https://github.com/AI-WorkDeck/aiworkdeck",
-   "owner": "AI-WorkDeck",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/340410259?v=4",
-   "stars": 195,
-   "forks": 27,
-   "open_issues": 36,
-   "language": "JavaScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-04T19:14:18Z",
-   "created_at": "2026-01-21T11:27:27Z",
-   "description": "Open-source AI workspace for legal document work: reviewable AI edits as tracked changes, linked sources, project history. Desktop app + plugin SDK. 开源法律 AI 文档工作台",
-   "topics": [
-    "ai-agents",
-    "ai-workspace",
-    "desktop-app",
-    "document-ai",
-    "document-management",
-    "electron",
-    "law",
-    "legal",
-    "legal-ai",
-    "legaltech",
-    "libreoffice",
-    "llm",
-    "mcp",
-    "ocr",
-    "plugin-system",
-    "rag",
-    "self-hosted",
-    "spring-boot",
-    "vue"
-   ],
-   "category": "Document Parsing",
-   "momentum": 57,
-   "rank": 69
+   "rank": 67
   },
   {
    "name": "InkDoc",
@@ -2302,7 +2222,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 57,
-   "rank": 70
+   "rank": 68
   },
   {
    "name": "markpdfdown",
@@ -2311,7 +2231,7 @@
    "url": "https://github.com/MarkPDFdown/markpdfdown",
    "owner": "MarkPDFdown",
    "owner_avatar": "https://avatars.githubusercontent.com/u/204117714?v=4",
-   "stars": 2330,
+   "stars": 2332,
    "forks": 187,
    "open_issues": 7,
    "language": "Python",
@@ -2330,7 +2250,47 @@
    ],
    "category": "PDF Extraction",
    "momentum": 56,
-   "rank": 71
+   "rank": 69
+  },
+  {
+   "name": "signaturepdf",
+   "full_name": "24eme/signaturepdf",
+   "slug": "24eme-signaturepdf",
+   "url": "https://github.com/24eme/signaturepdf",
+   "owner": "24eme",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/11614437?v=4",
+   "stars": 839,
+   "forks": 112,
+   "open_issues": 73,
+   "language": "JavaScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-10-22T08:03:41Z",
+   "created_at": "2021-05-03T22:31:55Z",
+   "description": "Free open-source web software for signing PDF (alone or with others) and also organize pages, edit metadata and compress pdf",
+   "topics": [
+    "js",
+    "pdf",
+    "pdf-compression",
+    "pdf-compressor",
+    "pdf-editor",
+    "pdf-extraction",
+    "pdf-format",
+    "pdf-manipulation",
+    "pdf-merge",
+    "pdf-merger",
+    "pdf-meta-editor",
+    "pdf-metadata",
+    "pdf-rotate",
+    "pdf-sign",
+    "pdf-signature",
+    "pdf-signer",
+    "pdf-tools",
+    "php",
+    "signature"
+   ],
+   "category": "PDF Extraction",
+   "momentum": 56,
+   "rank": 70
   },
   {
    "name": "pd3f",
@@ -2339,7 +2299,7 @@
    "url": "https://github.com/pd3f/pd3f",
    "owner": "pd3f",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69461661?v=4",
-   "stars": 337,
+   "stars": 338,
    "forks": 37,
    "open_issues": 0,
    "language": "Python",
@@ -2361,7 +2321,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 56,
-   "rank": 72
+   "rank": 71
   },
   {
    "name": "INF-MLLM",
@@ -2386,37 +2346,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 56,
-   "rank": 73
-  },
-  {
-   "name": "cjkfold",
-   "full_name": "cdcailf/cjkfold",
-   "slug": "cdcailf-cjkfold",
-   "url": "https://github.com/cdcailf/cjkfold",
-   "owner": "cdcailf",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/31536977?v=4",
-   "stars": 200,
-   "forks": 9,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-10-15T04:04:53Z",
-   "created_at": "2026-10-13T02:16:26Z",
-   "description": "Fold look-alike CJK glyphs (Kangxi radicals, CJK radical supplements) so text extracted from PDFs matches again.",
-   "topics": [
-    "chinese",
-    "cjk",
-    "nfkc",
-    "nlp",
-    "pdf-extraction",
-    "rag",
-    "retrieval",
-    "text-normalization",
-    "unicode"
-   ],
-   "category": "Document Parsing",
-   "momentum": 56,
-   "rank": 74
+   "rank": 72
   },
   {
    "name": "ARGUS",
@@ -2436,7 +2366,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 56,
-   "rank": 75
+   "rank": 73
   },
   {
    "name": "paddleocr-local",
@@ -2469,7 +2399,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 56,
-   "rank": 76
+   "rank": 74
   },
   {
    "name": "docling",
@@ -2478,7 +2408,7 @@
    "url": "https://github.com/unitedrhino/docling",
    "owner": "unitedrhino",
    "owner_avatar": "https://avatars.githubusercontent.com/u/184484712?v=4",
-   "stars": 113,
+   "stars": 114,
    "forks": 25,
    "open_issues": 3,
    "language": "Go",
@@ -2510,7 +2440,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 56,
-   "rank": 77
+   "rank": 75
   },
   {
    "name": "thepipe",
@@ -2543,7 +2473,37 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 55,
-   "rank": 78
+   "rank": 76
+  },
+  {
+   "name": "cjkfold",
+   "full_name": "cdcailf/cjkfold",
+   "slug": "cdcailf-cjkfold",
+   "url": "https://github.com/cdcailf/cjkfold",
+   "owner": "cdcailf",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/31536977?v=4",
+   "stars": 200,
+   "forks": 9,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-10-15T04:04:53Z",
+   "created_at": "2026-10-13T02:16:26Z",
+   "description": "Fold look-alike CJK glyphs (Kangxi radicals, CJK radical supplements) so text extracted from PDFs matches again.",
+   "topics": [
+    "chinese",
+    "cjk",
+    "nfkc",
+    "nlp",
+    "pdf-extraction",
+    "rag",
+    "retrieval",
+    "text-normalization",
+    "unicode"
+   ],
+   "category": "Document Parsing",
+   "momentum": 55,
+   "rank": 77
   },
   {
    "name": "pdf-to-csv-table-extactor",
@@ -2577,7 +2537,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 55,
-   "rank": 79
+   "rank": 78
   },
   {
    "name": "TurboOCR",
@@ -2586,7 +2546,7 @@
    "url": "https://github.com/aiptimizer/TurboOCR",
    "owner": "aiptimizer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/274521723?v=4",
-   "stars": 1169,
+   "stars": 1170,
    "forks": 122,
    "open_issues": 1,
    "language": "C++",
@@ -2615,7 +2575,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 54,
-   "rank": 80
+   "rank": 79
   },
   {
    "name": "doc2graph",
@@ -2645,7 +2605,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 54,
-   "rank": 81
+   "rank": 80
   },
   {
    "name": "hr-onboarding-agent",
@@ -2681,7 +2641,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 54,
-   "rank": 82
+   "rank": 81
   },
   {
    "name": "cortrix",
@@ -2692,10 +2652,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/286549032?v=4",
    "stars": 100,
    "forks": 13,
-   "open_issues": 31,
+   "open_issues": 32,
    "language": "C++",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T13:28:24Z",
+   "pushed_at": "2026-12-05T16:08:19Z",
    "created_at": "2026-05-21T06:17:27Z",
    "description": "Semantic storage for AI agents. Active pre-release.",
    "topics": [
@@ -2710,6 +2670,41 @@
    ],
    "category": "Document Parsing",
    "momentum": 54,
+   "rank": 82
+  },
+  {
+   "name": "ExtractThinker",
+   "full_name": "enoch3712/ExtractThinker",
+   "slug": "enoch3712-extractthinker",
+   "url": "https://github.com/enoch3712/ExtractThinker",
+   "owner": "enoch3712",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/9283394?v=4",
+   "stars": 1609,
+   "forks": 159,
+   "open_issues": 6,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-09-16T13:54:12Z",
+   "created_at": "2024-02-01T17:23:31Z",
+   "description": "ExtractThinker is a Document Intelligence library for LLMs, offering ORM-style interaction for flexible and powerful document workflows.",
+   "topics": [
+    "ai",
+    "document-image-analysis",
+    "document-intelligence",
+    "document-parsing",
+    "document-processing",
+    "langchain",
+    "llm",
+    "machine-learning",
+    "nlp",
+    "ocr",
+    "openai",
+    "pdf",
+    "pdf-to-text",
+    "python"
+   ],
+   "category": "VLM & Understanding",
+   "momentum": 53,
    "rank": 83
   },
   {
@@ -2747,8 +2742,36 @@
     "table-recognition"
    ],
    "category": "OCR Engines",
-   "momentum": 54,
+   "momentum": 53,
    "rank": 84
+  },
+  {
+   "name": "Umi-OCR",
+   "full_name": "hiroi-sora/Umi-OCR",
+   "slug": "hiroi-sora-umi-ocr",
+   "url": "https://github.com/hiroi-sora/Umi-OCR",
+   "owner": "hiroi-sora",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/56373419?v=4",
+   "stars": 49248,
+   "forks": 4817,
+   "open_issues": 373,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2025-11-20T14:58:13Z",
+   "created_at": "2022-03-28T04:01:46Z",
+   "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
+   "topics": [
+    "ocr",
+    "ocr-python",
+    "paddleocr",
+    "qml",
+    "qt",
+    "screenshot",
+    "umi-ocr"
+   ],
+   "category": "OCR Engines",
+   "momentum": 52,
+   "rank": 85
   },
   {
    "name": "Pix2Text",
@@ -2757,7 +2780,7 @@
    "url": "https://github.com/breezedeus/Pix2Text",
    "owner": "breezedeus",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6712673?v=4",
-   "stars": 3297,
+   "stars": 3298,
    "forks": 285,
    "open_issues": 43,
    "language": "Jupyter Notebook",
@@ -2780,96 +2803,8 @@
     "table-ocr"
    ],
    "category": "Document Parsing",
-   "momentum": 53,
-   "rank": 85
-  },
-  {
-   "name": "ExtractThinker",
-   "full_name": "enoch3712/ExtractThinker",
-   "slug": "enoch3712-extractthinker",
-   "url": "https://github.com/enoch3712/ExtractThinker",
-   "owner": "enoch3712",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/9283394?v=4",
-   "stars": 1610,
-   "forks": 159,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-09-16T13:54:12Z",
-   "created_at": "2024-02-01T17:23:31Z",
-   "description": "ExtractThinker is a Document Intelligence library for LLMs, offering ORM-style interaction for flexible and powerful document workflows.",
-   "topics": [
-    "ai",
-    "document-image-analysis",
-    "document-intelligence",
-    "document-parsing",
-    "document-processing",
-    "langchain",
-    "llm",
-    "machine-learning",
-    "nlp",
-    "ocr",
-    "openai",
-    "pdf",
-    "pdf-to-text",
-    "python"
-   ],
-   "category": "VLM & Understanding",
-   "momentum": 53,
+   "momentum": 52,
    "rank": 86
-  },
-  {
-   "name": "Umi-OCR",
-   "full_name": "hiroi-sora/Umi-OCR",
-   "slug": "hiroi-sora-umi-ocr",
-   "url": "https://github.com/hiroi-sora/Umi-OCR",
-   "owner": "hiroi-sora",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/56373419?v=4",
-   "stars": 49223,
-   "forks": 4815,
-   "open_issues": 372,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2025-11-20T14:58:13Z",
-   "created_at": "2022-03-28T04:01:46Z",
-   "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
-   "topics": [
-    "ocr",
-    "ocr-python",
-    "paddleocr",
-    "qml",
-    "qt",
-    "screenshot",
-    "umi-ocr"
-   ],
-   "category": "OCR Engines",
-   "momentum": 52,
-   "rank": 87
-  },
-  {
-   "name": "parsel",
-   "full_name": "shipfastlabs/parsel",
-   "slug": "shipfastlabs-parsel",
-   "url": "https://github.com/shipfastlabs/parsel",
-   "owner": "shipfastlabs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/197790885?v=4",
-   "stars": 372,
-   "forks": 10,
-   "open_issues": 0,
-   "language": "PHP",
-   "license": "MIT",
-   "pushed_at": "2026-10-16T09:37:29Z",
-   "created_at": "2026-05-29T14:48:28Z",
-   "description": "A fast, helpful, and open-source document parser for PHP",
-   "topics": [
-    "docs",
-    "ocr",
-    "pdf",
-    "text-extarction"
-   ],
-   "category": "Document Parsing",
-   "momentum": 52,
-   "rank": 88
   },
   {
    "name": "pawwork",
@@ -2878,7 +2813,7 @@
    "url": "https://github.com/Astro-Han/pawwork",
    "owner": "Astro-Han",
    "owner_avatar": "https://avatars.githubusercontent.com/u/255364436?v=4",
-   "stars": 232,
+   "stars": 233,
    "forks": 36,
    "open_issues": 12,
    "language": "TypeScript",
@@ -2910,7 +2845,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 52,
-   "rank": 89
+   "rank": 87
   },
   {
    "name": "papero-pdf-text-extractor",
@@ -2937,7 +2872,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 52,
-   "rank": 90
+   "rank": 88
   },
   {
    "name": "tesseract.js",
@@ -2946,8 +2881,8 @@
    "url": "https://github.com/naptha/tesseract.js",
    "owner": "naptha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7720173?v=4",
-   "stars": 38885,
-   "forks": 2408,
+   "stars": 38884,
+   "forks": 2407,
    "open_issues": 67,
    "language": "JavaScript",
    "license": "Apache-2.0",
@@ -2963,7 +2898,32 @@
    ],
    "category": "OCR Engines",
    "momentum": 51,
-   "rank": 91
+   "rank": 89
+  },
+  {
+   "name": "parsel",
+   "full_name": "shipfastlabs/parsel",
+   "slug": "shipfastlabs-parsel",
+   "url": "https://github.com/shipfastlabs/parsel",
+   "owner": "shipfastlabs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/197790885?v=4",
+   "stars": 372,
+   "forks": 10,
+   "open_issues": 0,
+   "language": "PHP",
+   "license": "MIT",
+   "pushed_at": "2026-10-16T09:37:29Z",
+   "created_at": "2026-05-29T14:48:28Z",
+   "description": "A fast, helpful, and open-source document parser for PHP",
+   "topics": [
+    "docs",
+    "ocr",
+    "pdf",
+    "text-extarction"
+   ],
+   "category": "Document Parsing",
+   "momentum": 51,
+   "rank": 90
   },
   {
    "name": "pdf-narrator",
@@ -2996,7 +2956,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 51,
-   "rank": 92
+   "rank": 91
   },
   {
    "name": "LightOnOCR",
@@ -3005,7 +2965,7 @@
    "url": "https://github.com/lightonai/LightOnOCR",
    "owner": "lightonai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32305486?v=4",
-   "stars": 95,
+   "stars": 96,
    "forks": 6,
    "open_issues": 2,
    "language": "Python",
@@ -3019,8 +2979,8 @@
     "ocr"
    ],
    "category": "Document Parsing",
-   "momentum": 50,
-   "rank": 93
+   "momentum": 49,
+   "rank": 92
   },
   {
    "name": "DeepSeek-OCR",
@@ -3029,8 +2989,8 @@
    "url": "https://github.com/deepseek-ai/DeepSeek-OCR",
    "owner": "deepseek-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-   "stars": 24220,
-   "forks": 2218,
+   "stars": 24218,
+   "forks": 2219,
    "open_issues": 288,
    "language": "Python",
    "license": "MIT",
@@ -3040,7 +3000,7 @@
    "topics": [],
    "category": "OCR Engines",
    "momentum": 48,
-   "rank": 94
+   "rank": 93
   },
   {
    "name": "document-SKILLs",
@@ -3071,7 +3031,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 48,
-   "rank": 95
+   "rank": 94
   },
   {
    "name": "LaTeX-OCR",
@@ -3080,7 +3040,7 @@
    "url": "https://github.com/lukas-blecher/LaTeX-OCR",
    "owner": "lukas-blecher",
    "owner_avatar": "https://avatars.githubusercontent.com/u/55287601?v=4",
-   "stars": 16645,
+   "stars": 16643,
    "forks": 1299,
    "open_issues": 159,
    "language": "Python",
@@ -3109,7 +3069,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 47,
-   "rank": 96
+   "rank": 95
   },
   {
    "name": "docslight",
@@ -3148,7 +3108,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 47,
-   "rank": 97
+   "rank": 96
   },
   {
    "name": "JiaJiaOCR",
@@ -3175,7 +3135,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 47,
-   "rank": 98
+   "rank": 97
   },
   {
    "name": "gxpdf",
@@ -3206,7 +3166,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 47,
-   "rank": 99
+   "rank": 98
   },
   {
    "name": "ddddocr",
@@ -3215,7 +3175,7 @@
    "url": "https://github.com/sml2h3/ddddocr",
    "owner": "sml2h3",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17084976?v=4",
-   "stars": 15001,
+   "stars": 15002,
    "forks": 2368,
    "open_issues": 123,
    "language": "Python",
@@ -3230,7 +3190,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 46,
-   "rank": 100
+   "rank": 99
   },
   {
    "name": "rag-tender",
@@ -3266,7 +3226,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 46,
-   "rank": 101
+   "rank": 100
   },
   {
    "name": "chineseocr_lite",
@@ -3290,7 +3250,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 45,
-   "rank": 102
+   "rank": 101
   },
   {
    "name": "zerox",
@@ -3299,7 +3259,7 @@
    "url": "https://github.com/getomni-ai/zerox",
    "owner": "getomni-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/152649903?v=4",
-   "stars": 12248,
+   "stars": 12246,
    "forks": 840,
    "open_issues": 92,
    "language": "TypeScript",
@@ -3313,7 +3273,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 45,
-   "rank": 103
+   "rank": 102
   },
   {
    "name": "docling-api",
@@ -3322,8 +3282,8 @@
    "url": "https://github.com/drmingler/docling-api",
    "owner": "drmingler",
    "owner_avatar": "https://avatars.githubusercontent.com/u/56904252?v=4",
-   "stars": 1509,
-   "forks": 348,
+   "stars": 1508,
+   "forks": 347,
    "open_issues": 9,
    "language": "Python",
    "license": "MIT",
@@ -3343,7 +3303,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 45,
-   "rank": 104
+   "rank": 103
   },
   {
    "name": "zpdf",
@@ -3372,7 +3332,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 45,
-   "rank": 105
+   "rank": 104
   },
   {
    "name": "pdftools",
@@ -3402,7 +3362,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 45,
-   "rank": 106
+   "rank": 105
   },
   {
    "name": "parsehawk",
@@ -3440,7 +3400,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 45,
-   "rank": 107
+   "rank": 106
   },
   {
    "name": "nougat",
@@ -3460,7 +3420,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 44,
-   "rank": 108
+   "rank": 107
   },
   {
    "name": "Bob",
@@ -3469,7 +3429,7 @@
    "url": "https://github.com/ripperhe/Bob",
    "owner": "ripperhe",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13943595?v=4",
-   "stars": 9765,
+   "stars": 9764,
    "forks": 517,
    "open_issues": 108,
    "language": "",
@@ -3498,7 +3458,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 44,
-   "rank": 109
+   "rank": 108
   },
   {
    "name": "dots.ocr",
@@ -3507,7 +3467,7 @@
    "url": "https://github.com/studio-dots-ai/dots.ocr",
    "owner": "studio-dots-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211634691?v=4",
-   "stars": 9260,
+   "stars": 9261,
    "forks": 806,
    "open_issues": 145,
    "language": "Python",
@@ -3518,7 +3478,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 44,
-   "rank": 110
+   "rank": 109
   },
   {
    "name": "Dolphin",
@@ -3548,7 +3508,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 44,
-   "rank": 111
+   "rank": 110
   },
   {
    "name": "GOT-OCR2.0",
@@ -3568,7 +3528,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 43,
-   "rank": 112
+   "rank": 111
   },
   {
    "name": "omniparse",
@@ -3577,8 +3537,8 @@
    "url": "https://github.com/adithya-s-k/omniparse",
    "owner": "adithya-s-k",
    "owner_avatar": "https://avatars.githubusercontent.com/u/27956426?v=4",
-   "stars": 7937,
-   "forks": 669,
+   "stars": 7936,
+   "forks": 668,
    "open_issues": 75,
    "language": "Python",
    "license": "GPL-3.0",
@@ -3597,7 +3557,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 43,
-   "rank": 113
+   "rank": 112
   },
   {
    "name": "paperless",
@@ -3606,7 +3566,7 @@
    "url": "https://github.com/the-paperless-project/paperless",
    "owner": "the-paperless-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/47271576?v=4",
-   "stars": 7909,
+   "stars": 7908,
    "forks": 495,
    "open_issues": 177,
    "language": "Python",
@@ -3623,7 +3583,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 43,
-   "rank": 114
+   "rank": 113
   },
   {
    "name": "ailab",
@@ -3632,7 +3592,7 @@
    "url": "https://github.com/microsoft/ailab",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 7845,
+   "stars": 7846,
    "forks": 1385,
    "open_issues": 84,
    "language": "C#",
@@ -3662,7 +3622,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 43,
-   "rank": 115
+   "rank": 114
   },
   {
    "name": "tessdata",
@@ -3672,7 +3632,7 @@
    "owner": "tesseract-ocr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8401422?v=4",
    "stars": 7700,
-   "forks": 2422,
+   "forks": 2421,
    "open_issues": 61,
    "language": "",
    "license": "Apache-2.0",
@@ -3685,7 +3645,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 43,
-   "rank": 116
+   "rank": 115
   },
   {
    "name": "pdf-to-markdown",
@@ -3717,7 +3677,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 43,
-   "rank": 117
+   "rank": 116
   },
   {
    "name": "donut",
@@ -3744,7 +3704,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 42,
-   "rank": 118
+   "rank": 117
   },
   {
    "name": "chineseocr",
@@ -3773,7 +3733,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 42,
-   "rank": 119
+   "rank": 118
   },
   {
    "name": "layout-parser",
@@ -3804,7 +3764,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 42,
-   "rank": 120
+   "rank": 119
   },
   {
    "name": "doc7",
@@ -3813,7 +3773,7 @@
    "url": "https://github.com/magicrew/doc7",
    "owner": "magicrew",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266043650?v=4",
-   "stars": 727,
+   "stars": 728,
    "forks": 39,
    "open_issues": 1,
    "language": "Go",
@@ -3833,7 +3793,83 @@
    ],
    "category": "Document Parsing",
    "momentum": 42,
+   "rank": 120
+  },
+  {
+   "name": "laravel-ocr",
+   "full_name": "mayaramyadav/laravel-ocr",
+   "slug": "mayaramyadav-laravel-ocr",
+   "url": "https://github.com/mayaramyadav/laravel-ocr",
+   "owner": "mayaramyadav",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/91020912?v=4",
+   "stars": 196,
+   "forks": 20,
+   "open_issues": 0,
+   "language": "PHP",
+   "license": "",
+   "pushed_at": "2026-09-10T10:29:38Z",
+   "created_at": "2026-02-13T08:19:45Z",
+   "description": "Laravel OCR & Document Data Extractor – A powerful OCR and document parsing engine for Laravel. It provides intelligent text extraction, structured data parsing, and AI-powered cleanup for documents like invoices, receipts, and PDFs.",
+   "topics": [
+    "laravel",
+    "laravel-package",
+    "ocr",
+    "ocr-text-reader",
+    "php"
+   ],
+   "category": "OCR Engines",
+   "momentum": 42,
    "rank": 121
+  },
+  {
+   "name": "vision-agent",
+   "full_name": "landing-ai/vision-agent",
+   "slug": "landing-ai-vision-agent",
+   "url": "https://github.com/landing-ai/vision-agent",
+   "owner": "landing-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/34525670?v=4",
+   "stars": 5300,
+   "forks": 594,
+   "open_issues": 13,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-01-29T06:23:55Z",
+   "created_at": "2024-02-13T02:06:20Z",
+   "description": "This tool has been deprecated. Use Agentic Document Extraction instead.",
+   "topics": [],
+   "category": "Document Parsing",
+   "momentum": 41,
+   "rank": 122
+  },
+  {
+   "name": "SwiftOCR",
+   "full_name": "NMAC427/SwiftOCR",
+   "slug": "nmac427-swiftocr",
+   "url": "https://github.com/NMAC427/SwiftOCR",
+   "owner": "NMAC427",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/9914734?v=4",
+   "stars": 4629,
+   "forks": 474,
+   "open_issues": 86,
+   "language": "Swift",
+   "license": "Apache-2.0",
+   "pushed_at": "2020-12-13T08:49:55Z",
+   "created_at": "2016-04-22T08:39:02Z",
+   "description": "Fast and simple OCR library written in Swift",
+   "topics": [
+    "deprecated",
+    "ios",
+    "macos",
+    "ocr",
+    "ocr-engine",
+    "ocr-library",
+    "optical-character-recognition",
+    "swift",
+    "swiftocr"
+   ],
+   "category": "OCR Engines",
+   "momentum": 41,
+   "rank": 123
   },
   {
    "name": "parsemypdf",
@@ -3871,104 +3907,8 @@
     "unstructured-io"
    ],
    "category": "PDF Extraction",
-   "momentum": 42,
-   "rank": 122
-  },
-  {
-   "name": "laravel-ocr",
-   "full_name": "mayaramyadav/laravel-ocr",
-   "slug": "mayaramyadav-laravel-ocr",
-   "url": "https://github.com/mayaramyadav/laravel-ocr",
-   "owner": "mayaramyadav",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/91020912?v=4",
-   "stars": 196,
-   "forks": 20,
-   "open_issues": 0,
-   "language": "PHP",
-   "license": "",
-   "pushed_at": "2026-09-10T10:29:38Z",
-   "created_at": "2026-02-13T08:19:45Z",
-   "description": "Laravel OCR & Document Data Extractor – A powerful OCR and document parsing engine for Laravel. It provides intelligent text extraction, structured data parsing, and AI-powered cleanup for documents like invoices, receipts, and PDFs.",
-   "topics": [
-    "laravel",
-    "laravel-package",
-    "ocr",
-    "ocr-text-reader",
-    "php"
-   ],
-   "category": "OCR Engines",
-   "momentum": 42,
-   "rank": 123
-  },
-  {
-   "name": "vision-agent",
-   "full_name": "landing-ai/vision-agent",
-   "slug": "landing-ai-vision-agent",
-   "url": "https://github.com/landing-ai/vision-agent",
-   "owner": "landing-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/34525670?v=4",
-   "stars": 5300,
-   "forks": 594,
-   "open_issues": 13,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-01-29T06:23:55Z",
-   "created_at": "2024-02-13T02:06:20Z",
-   "description": "This tool has been deprecated. Use Agentic Document Extraction instead.",
-   "topics": [],
-   "category": "Document Parsing",
    "momentum": 41,
    "rank": 124
-  },
-  {
-   "name": "SwiftOCR",
-   "full_name": "NMAC427/SwiftOCR",
-   "slug": "nmac427-swiftocr",
-   "url": "https://github.com/NMAC427/SwiftOCR",
-   "owner": "NMAC427",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/9914734?v=4",
-   "stars": 4629,
-   "forks": 474,
-   "open_issues": 86,
-   "language": "Swift",
-   "license": "Apache-2.0",
-   "pushed_at": "2020-12-13T08:49:55Z",
-   "created_at": "2016-04-22T08:39:02Z",
-   "description": "Fast and simple OCR library written in Swift",
-   "topics": [
-    "deprecated",
-    "ios",
-    "macos",
-    "ocr",
-    "ocr-engine",
-    "ocr-library",
-    "optical-character-recognition",
-    "swift",
-    "swiftocr"
-   ],
-   "category": "OCR Engines",
-   "momentum": 41,
-   "rank": 125
-  },
-  {
-   "name": "ColiVara",
-   "full_name": "tjmlabs/ColiVara",
-   "slug": "tjmlabs-colivara",
-   "url": "https://github.com/tjmlabs/ColiVara",
-   "owner": "tjmlabs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/174271975?v=4",
-   "stars": 1484,
-   "forks": 118,
-   "open_issues": 7,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-07-08T15:56:00Z",
-   "created_at": "2024-09-21T01:42:20Z",
-   "description": "Colivara is a suite of services that allows you to store, search, and retrieve documents based on their visual embedding. ColiVara has state of the art retrieval performance on both text and visual documents. using vision models instead of chunking and text-processing for documents. No OCR, no text extraction, no broken tables, or missing images.",
-   "topics": [],
-   "category": "OCR Engines",
-   "momentum": 41,
-   "rank": 126
   },
   {
    "name": "opencode-parser",
@@ -3977,7 +3917,7 @@
    "url": "https://github.com/TejasS1233/opencode-parser",
    "owner": "TejasS1233",
    "owner_avatar": "https://avatars.githubusercontent.com/u/145673356?v=4",
-   "stars": 75,
+   "stars": 74,
    "forks": 4,
    "open_issues": 0,
    "language": "TypeScript",
@@ -4009,7 +3949,27 @@
    ],
    "category": "PDF Extraction",
    "momentum": 41,
-   "rank": 127
+   "rank": 125
+  },
+  {
+   "name": "ColiVara",
+   "full_name": "tjmlabs/ColiVara",
+   "slug": "tjmlabs-colivara",
+   "url": "https://github.com/tjmlabs/ColiVara",
+   "owner": "tjmlabs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/174271975?v=4",
+   "stars": 1484,
+   "forks": 118,
+   "open_issues": 7,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-07-08T15:56:00Z",
+   "created_at": "2024-09-21T01:42:20Z",
+   "description": "Colivara is a suite of services that allows you to store, search, and retrieve documents based on their visual embedding. ColiVara has state of the art retrieval performance on both text and visual documents. using vision models instead of chunking and text-processing for documents. No OCR, no text extraction, no broken tables, or missing images.",
+   "topics": [],
+   "category": "OCR Engines",
+   "momentum": 40,
+   "rank": 126
   },
   {
    "name": "eSearch-OCR",
@@ -4035,7 +3995,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 40,
-   "rank": 128
+   "rank": 127
   },
   {
    "name": "DocMeld",
@@ -4074,7 +4034,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 40,
-   "rank": 129
+   "rank": 128
   },
   {
    "name": "camelot",
@@ -4099,7 +4059,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 39,
-   "rank": 130
+   "rank": 129
   },
   {
    "name": "text-extract-api",
@@ -4129,27 +4089,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 39,
-   "rank": 131
-  },
-  {
-   "name": "gmft",
-   "full_name": "conjuncts/gmft",
-   "slug": "conjuncts-gmft",
-   "url": "https://github.com/conjuncts/gmft",
-   "owner": "conjuncts",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/67614673?v=4",
-   "stars": 546,
-   "forks": 41,
-   "open_issues": 26,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-07-24T02:53:16Z",
-   "created_at": "2024-06-08T23:41:16Z",
-   "description": "Lightweight, performant, deep table extraction",
-   "topics": [],
-   "category": "Table Extraction",
-   "momentum": 39,
-   "rank": 132
+   "rank": 130
   },
   {
    "name": "OCR-buddy",
@@ -4190,7 +4130,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 39,
-   "rank": 133
+   "rank": 131
   },
   {
    "name": "table-transformer",
@@ -4215,7 +4155,27 @@
    ],
    "category": "Table Extraction",
    "momentum": 38,
-   "rank": 134
+   "rank": 132
+  },
+  {
+   "name": "gmft",
+   "full_name": "conjuncts/gmft",
+   "slug": "conjuncts-gmft",
+   "url": "https://github.com/conjuncts/gmft",
+   "owner": "conjuncts",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/67614673?v=4",
+   "stars": 546,
+   "forks": 41,
+   "open_issues": 26,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-07-24T02:53:16Z",
+   "created_at": "2024-06-08T23:41:16Z",
+   "description": "Lightweight, performant, deep table extraction",
+   "topics": [],
+   "category": "Table Extraction",
+   "momentum": 38,
+   "rank": 133
   },
   {
    "name": "mPLUG-DocOwl",
@@ -4242,7 +4202,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 37,
-   "rank": 135
+   "rank": 134
   },
   {
    "name": "docext",
@@ -4283,7 +4243,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 37,
-   "rank": 136
+   "rank": 135
   },
   {
    "name": "OnnxOCR",
@@ -4292,7 +4252,7 @@
    "url": "https://github.com/jingsongliujing/OnnxOCR",
    "owner": "jingsongliujing",
    "owner_avatar": "https://avatars.githubusercontent.com/u/45508593?v=4",
-   "stars": 1884,
+   "stars": 1885,
    "forks": 201,
    "open_issues": 47,
    "language": "Python",
@@ -4313,7 +4273,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 37,
-   "rank": 137
+   "rank": 136
   },
   {
    "name": "CnSTD",
@@ -4342,7 +4302,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 37,
-   "rank": 138
+   "rank": 137
   },
   {
    "name": "AdvancedLiterateMachinery",
@@ -4383,7 +4343,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 36,
-   "rank": 139
+   "rank": 138
   },
   {
    "name": "pdf-to-markdown",
@@ -4406,7 +4366,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 36,
-   "rank": 140
+   "rank": 139
   },
   {
    "name": "docstrange",
@@ -4415,7 +4375,7 @@
    "url": "https://github.com/NanoNets/docstrange",
    "owner": "NanoNets",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30330951?v=4",
-   "stars": 1586,
+   "stars": 1587,
    "forks": 138,
    "open_issues": 12,
    "language": "Python",
@@ -4440,7 +4400,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 35,
-   "rank": 141
+   "rank": 140
   },
   {
    "name": "documind",
@@ -4474,7 +4434,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 35,
-   "rank": 142
+   "rank": 141
   },
   {
    "name": "mupdf.js",
@@ -4502,7 +4462,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 35,
-   "rank": 143
+   "rank": 142
   },
   {
    "name": "PubLayNet",
@@ -4532,7 +4492,54 @@
    ],
    "category": "Table Extraction",
    "momentum": 35,
+   "rank": 143
+  },
+  {
+   "name": "e2m",
+   "full_name": "wisupai/e2m",
+   "slug": "wisupai-e2m",
+   "url": "https://github.com/wisupai/e2m",
+   "owner": "wisupai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/177441637?v=4",
+   "stars": 1292,
+   "forks": 76,
+   "open_issues": 17,
+   "language": "Jupyter Notebook",
+   "license": "Apache-2.0",
+   "pushed_at": "2024-09-08T08:18:11Z",
+   "created_at": "2024-08-04T04:57:09Z",
+   "description": "E2M converts various file types (doc, docx, epub, html, htm, url, pdf, ppt, pptx, mp3, m4a) into Markdown. It’s easy to install, with dedicated parsers and converters, supporting custom configs. E2M offers an all-in-one, flexible, and open-source solution.",
+   "topics": [
+    "doc2x",
+    "e2m",
+    "llm",
+    "markdown",
+    "pdf-to-markdown",
+    "text-cleaning"
+   ],
+   "category": "PDF Extraction",
+   "momentum": 34,
    "rank": 144
+  },
+  {
+   "name": "rlama",
+   "full_name": "DonTizi/rlama",
+   "slug": "dontizi-rlama",
+   "url": "https://github.com/DonTizi/rlama",
+   "owner": "DonTizi",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/66443081?v=4",
+   "stars": 1096,
+   "forks": 70,
+   "open_issues": 25,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed_at": "2025-08-09T16:24:43Z",
+   "created_at": "2025-03-05T04:03:37Z",
+   "description": "A powerful document AI question-answering tool that connects to your local Ollama models. Create, manage, and interact with RAG systems for all your document needs.",
+   "topics": [],
+   "category": "Document Parsing",
+   "momentum": 34,
+   "rank": 145
   },
   {
    "name": "scan-to-practice",
@@ -4562,55 +4569,8 @@
     "quality-assurance"
    ],
    "category": "Document Parsing",
-   "momentum": 35,
-   "rank": 145
-  },
-  {
-   "name": "e2m",
-   "full_name": "wisupai/e2m",
-   "slug": "wisupai-e2m",
-   "url": "https://github.com/wisupai/e2m",
-   "owner": "wisupai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/177441637?v=4",
-   "stars": 1293,
-   "forks": 76,
-   "open_issues": 17,
-   "language": "Jupyter Notebook",
-   "license": "Apache-2.0",
-   "pushed_at": "2024-09-08T08:18:11Z",
-   "created_at": "2024-08-04T04:57:09Z",
-   "description": "E2M converts various file types (doc, docx, epub, html, htm, url, pdf, ppt, pptx, mp3, m4a) into Markdown. It’s easy to install, with dedicated parsers and converters, supporting custom configs. E2M offers an all-in-one, flexible, and open-source solution.",
-   "topics": [
-    "doc2x",
-    "e2m",
-    "llm",
-    "markdown",
-    "pdf-to-markdown",
-    "text-cleaning"
-   ],
-   "category": "PDF Extraction",
    "momentum": 34,
    "rank": 146
-  },
-  {
-   "name": "rlama",
-   "full_name": "DonTizi/rlama",
-   "slug": "dontizi-rlama",
-   "url": "https://github.com/DonTizi/rlama",
-   "owner": "DonTizi",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/66443081?v=4",
-   "stars": 1096,
-   "forks": 70,
-   "open_issues": 25,
-   "language": "Go",
-   "license": "Apache-2.0",
-   "pushed_at": "2025-08-09T16:24:43Z",
-   "created_at": "2025-03-05T04:03:37Z",
-   "description": "A powerful document AI question-answering tool that connects to your local Ollama models. Create, manage, and interact with RAG systems for all your document needs.",
-   "topics": [],
-   "category": "Document Parsing",
-   "momentum": 34,
-   "rank": 147
   },
   {
    "name": "marker-api",
@@ -4639,7 +4599,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 33,
-   "rank": 148
+   "rank": 147
   },
   {
    "name": "spacy-layout",
@@ -4670,7 +4630,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 33,
-   "rank": 149
+   "rank": 148
   },
   {
    "name": "api-llm-ocr",
@@ -4699,7 +4659,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 33,
-   "rank": 150
+   "rank": 149
   },
   {
    "name": "MinerU-Diffusion",
@@ -4736,42 +4696,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 33,
-   "rank": 151
-  },
-  {
-   "name": "Folio-OCR",
-   "full_name": "vorojar/Folio-OCR",
-   "slug": "vorojar-folio-ocr",
-   "url": "https://github.com/vorojar/Folio-OCR",
-   "owner": "vorojar",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/130814500?v=4",
-   "stars": 484,
-   "forks": 63,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-06-18T09:42:19Z",
-   "created_at": "2026-02-07T02:19:14Z",
-   "description": "Open-source batch OCR workbench — a free, local alternative to ABBYY FineReader. Powered by Ollama + GLM-OCR + PP-DocLayoutV3, ~0.5s/page on RTX 4090. Three-panel editor, layout-aware, PDF/image batch processing, Markdown/Word export. 批量OCR工作台，纯本地运行，免费平替ABBYY，适合书籍文档数字化。",
-   "topics": [
-    "abbyy-alternative",
-    "batch-ocr",
-    "book-digitization",
-    "document-ocr",
-    "document-processing",
-    "glm-ocr",
-    "layout-detection",
-    "local-ai",
-    "markdown-export",
-    "ocr",
-    "offline",
-    "ollama",
-    "pdf-ocr",
-    "privacy"
-   ],
-   "category": "OCR Engines",
-   "momentum": 32,
-   "rank": 152
+   "rank": 150
   },
   {
    "name": "DocumentLayoutAnalysis",
@@ -4809,7 +4734,42 @@
    ],
    "category": "Layout & Structure",
    "momentum": 31,
-   "rank": 153
+   "rank": 151
+  },
+  {
+   "name": "Folio-OCR",
+   "full_name": "vorojar/Folio-OCR",
+   "slug": "vorojar-folio-ocr",
+   "url": "https://github.com/vorojar/Folio-OCR",
+   "owner": "vorojar",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/130814500?v=4",
+   "stars": 484,
+   "forks": 63,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-06-18T09:42:19Z",
+   "created_at": "2026-02-07T02:19:14Z",
+   "description": "Open-source batch OCR workbench — a free, local alternative to ABBYY FineReader. Powered by Ollama + GLM-OCR + PP-DocLayoutV3, ~0.5s/page on RTX 4090. Three-panel editor, layout-aware, PDF/image batch processing, Markdown/Word export. 批量OCR工作台，纯本地运行，免费平替ABBYY，适合书籍文档数字化。",
+   "topics": [
+    "abbyy-alternative",
+    "batch-ocr",
+    "book-digitization",
+    "document-ocr",
+    "document-processing",
+    "glm-ocr",
+    "layout-detection",
+    "local-ai",
+    "markdown-export",
+    "ocr",
+    "offline",
+    "ollama",
+    "pdf-ocr",
+    "privacy"
+   ],
+   "category": "OCR Engines",
+   "momentum": 31,
+   "rank": 152
   },
   {
    "name": "Documents-Parsing-Lab",
@@ -4835,7 +4795,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 31,
-   "rank": 154
+   "rank": 153
   },
   {
    "name": "PICK-pytorch",
@@ -4862,7 +4822,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 30,
-   "rank": 155
+   "rank": 154
   },
   {
    "name": "DeepSeek-OCR-Web",
@@ -4882,7 +4842,7 @@
    "topics": [],
    "category": "OCR Engines",
    "momentum": 30,
-   "rank": 156
+   "rank": 155
   },
   {
    "name": "NexusRAG",
@@ -4919,7 +4879,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 30,
-   "rank": 157
+   "rank": 156
   },
   {
    "name": "DocLayNet",
@@ -4939,7 +4899,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 30,
-   "rank": 158
+   "rank": 157
   },
   {
    "name": "dots.mocr",
@@ -4959,7 +4919,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 29,
-   "rank": 159
+   "rank": 158
   },
   {
    "name": "remarks",
@@ -4994,45 +4954,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 29,
-   "rank": 160
-  },
-  {
-   "name": "docslight",
-   "full_name": "ComPDF-derek/docslight",
-   "slug": "compdf-derek-docslight",
-   "url": "https://github.com/ComPDF-derek/docslight",
-   "owner": "ComPDF-derek",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/301601462?v=4",
-   "stars": 52,
-   "forks": 12,
-   "open_issues": 0,
-   "language": "Vue",
-   "license": "LGPL-3.0",
-   "pushed_at": "2026-07-31T06:12:06Z",
-   "created_at": "2026-07-09T05:23:28Z",
-   "description": "Part of the KDAN ecosystem, DocSlight offers document parsing, OCR, and data extraction that turn PDFs, scans, images, and Office files into structured outputs for RAG pipelines, AI agents, and enterprise document automation.",
-   "topics": [
-    "document-data-extraction",
-    "document-information-extraction",
-    "document-parser",
-    "document-parsing",
-    "docx-to-json",
-    "image-parser",
-    "image-to-json",
-    "intelligent-document-processing-open-source",
-    "ocr",
-    "open-source",
-    "open-source-document-data-extraction",
-    "open-source-ocr",
-    "open-source-pdf-parsing",
-    "pdf-ocr-open-source",
-    "pdf-parser",
-    "pdf-to-json",
-    "python-pdf-parser"
-   ],
-   "category": "OCR Engines",
-   "momentum": 29,
-   "rank": 161
+   "rank": 159
   },
   {
    "name": "LiLT",
@@ -5060,7 +4982,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 28,
-   "rank": 162
+   "rank": 160
   },
   {
    "name": "rowfill",
@@ -5099,7 +5021,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 28,
-   "rank": 163
+   "rank": 161
   },
   {
    "name": "MDocAgent",
@@ -5119,7 +5041,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 28,
-   "rank": 164
+   "rank": 162
   },
   {
    "name": "TableNet",
@@ -5139,7 +5061,7 @@
    "topics": [],
    "category": "Table Extraction",
    "momentum": 28,
-   "rank": 165
+   "rank": 163
   },
   {
    "name": "agent-fetch",
@@ -5177,7 +5099,45 @@
    ],
    "category": "Document Parsing",
    "momentum": 28,
-   "rank": 166
+   "rank": 164
+  },
+  {
+   "name": "docslight",
+   "full_name": "ComPDF-derek/docslight",
+   "slug": "compdf-derek-docslight",
+   "url": "https://github.com/ComPDF-derek/docslight",
+   "owner": "ComPDF-derek",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/301601462?v=4",
+   "stars": 52,
+   "forks": 12,
+   "open_issues": 0,
+   "language": "Vue",
+   "license": "LGPL-3.0",
+   "pushed_at": "2026-07-31T06:12:06Z",
+   "created_at": "2026-07-09T05:23:28Z",
+   "description": "Part of the KDAN ecosystem, DocSlight offers document parsing, OCR, and data extraction that turn PDFs, scans, images, and Office files into structured outputs for RAG pipelines, AI agents, and enterprise document automation.",
+   "topics": [
+    "document-data-extraction",
+    "document-information-extraction",
+    "document-parser",
+    "document-parsing",
+    "docx-to-json",
+    "image-parser",
+    "image-to-json",
+    "intelligent-document-processing-open-source",
+    "ocr",
+    "open-source",
+    "open-source-document-data-extraction",
+    "open-source-ocr",
+    "open-source-pdf-parsing",
+    "pdf-ocr-open-source",
+    "pdf-parser",
+    "pdf-to-json",
+    "python-pdf-parser"
+   ],
+   "category": "OCR Engines",
+   "momentum": 28,
+   "rank": 165
   },
   {
    "name": "CDLA",
@@ -5197,7 +5157,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 27,
-   "rank": 167
+   "rank": 166
   },
   {
    "name": "docformer",
@@ -5217,7 +5177,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 27,
-   "rank": 168
+   "rank": 167
   },
   {
    "name": "RapidLayout",
@@ -5243,7 +5203,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 27,
-   "rank": 169
+   "rank": 168
   },
   {
    "name": "ExtractTable-py",
@@ -5270,7 +5230,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 27,
-   "rank": 170
+   "rank": 169
   },
   {
    "name": "identitydocuments",
@@ -5297,7 +5257,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 27,
-   "rank": 171
+   "rank": 170
   },
   {
    "name": "uniflow",
@@ -5321,7 +5281,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 26,
-   "rank": 172
+   "rank": 171
   },
   {
    "name": "pdf-parse",
@@ -5360,7 +5320,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 26,
-   "rank": 173
+   "rank": 172
   },
   {
    "name": "tabula-sharp",
@@ -5399,7 +5359,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 26,
-   "rank": 174
+   "rank": 173
   },
   {
    "name": "layout-model-training",
@@ -5419,7 +5379,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 26,
-   "rank": 175
+   "rank": 174
   },
   {
    "name": "Document-AI-Recommendations",
@@ -5445,7 +5405,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 26,
-   "rank": 176
+   "rank": 175
   },
   {
    "name": "RapidDocEx",
@@ -5468,7 +5428,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 26,
-   "rank": 177
+   "rank": 176
   },
   {
    "name": "Fox",
@@ -5488,7 +5448,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 25,
-   "rank": 178
+   "rank": 177
   },
   {
    "name": "Tabulo",
@@ -5525,7 +5485,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 25,
-   "rank": 179
+   "rank": 178
   },
   {
    "name": "DeepLayout",
@@ -5545,7 +5505,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 25,
-   "rank": 180
+   "rank": 179
   },
   {
    "name": "P2PaLA",
@@ -5576,7 +5536,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 25,
-   "rank": 181
+   "rank": 180
   },
   {
    "name": "gpt-summarizer",
@@ -5596,7 +5556,7 @@
    "topics": [],
    "category": "PDF Extraction",
    "momentum": 25,
-   "rank": 182
+   "rank": 181
   },
   {
    "name": "document-parsers-list",
@@ -5626,7 +5586,7 @@
    ],
    "category": "Collections",
    "momentum": 25,
-   "rank": 183
+   "rank": 182
   },
   {
    "name": "Hyper-Table-OCR",
@@ -5652,7 +5612,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 25,
-   "rank": 184
+   "rank": 183
   },
   {
    "name": "docxtractr",
@@ -5679,7 +5639,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 25,
-   "rank": 185
+   "rank": 184
   },
   {
    "name": "knwler",
@@ -5688,8 +5648,8 @@
    "url": "https://github.com/Orbifold/knwler",
    "owner": "Orbifold",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2377906?v=4",
-   "stars": 165,
-   "forks": 16,
+   "stars": 166,
+   "forks": 17,
    "open_issues": 0,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5702,7 +5662,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 25,
-   "rank": 186
+   "rank": 185
   },
   {
    "name": "PDFConverter",
@@ -5734,7 +5694,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 25,
-   "rank": 187
+   "rank": 186
   },
   {
    "name": "chug",
@@ -5763,7 +5723,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 24,
-   "rank": 188
+   "rank": 187
   },
   {
    "name": "Table-Detection-using-Deep-learning",
@@ -5783,7 +5743,7 @@
    "topics": [],
    "category": "Table Extraction",
    "momentum": 24,
-   "rank": 189
+   "rank": 188
   },
   {
    "name": "OpenKP",
@@ -5803,7 +5763,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 24,
-   "rank": 190
+   "rank": 189
   },
   {
    "name": "MMLongBench-Doc",
@@ -5823,7 +5783,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 24,
-   "rank": 191
+   "rank": 190
   },
   {
    "name": "InstructDoc",
@@ -5843,7 +5803,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 24,
-   "rank": 192
+   "rank": 191
   },
   {
    "name": "DocLLM",
@@ -5863,7 +5823,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 24,
-   "rank": 193
+   "rank": 192
   },
   {
    "name": "gds2Para",
@@ -5893,7 +5853,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 24,
-   "rank": 194
+   "rank": 193
   },
   {
    "name": "TokenFD",
@@ -5913,7 +5873,7 @@
    "topics": [],
    "category": "VLM & Understanding",
    "momentum": 24,
-   "rank": 195
+   "rank": 194
   },
   {
    "name": "PDFs-TextExtract",
@@ -5946,7 +5906,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 24,
-   "rank": 196
+   "rank": 195
   },
   {
    "name": "seq2seq-layout-analysis",
@@ -5966,7 +5926,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 23,
-   "rank": 197
+   "rank": 196
   },
   {
    "name": "ocr-python",
@@ -6003,7 +5963,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 23,
-   "rank": 198
+   "rank": 197
   },
   {
    "name": "document-layout-analysis",
@@ -6023,7 +5983,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 23,
-   "rank": 199
+   "rank": 198
   },
   {
    "name": "CCKS2019-Task5",
@@ -6052,7 +6012,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 23,
-   "rank": 200
+   "rank": 199
   },
   {
    "name": "german-ocr",
@@ -6087,7 +6047,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 23,
-   "rank": 201
+   "rank": 200
   },
   {
    "name": "ultimateCreditCard-SDK",
@@ -6128,7 +6088,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 23,
-   "rank": 202
+   "rank": 201
   },
   {
    "name": "webvicob",
@@ -6153,7 +6113,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 23,
-   "rank": 203
+   "rank": 202
   },
   {
    "name": "Flamehaven-Filesearch",
@@ -6193,7 +6153,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 23,
-   "rank": 204
+   "rank": 203
   },
   {
    "name": "SlideVQA",
@@ -6219,7 +6179,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 23,
-   "rank": 205
+   "rank": 204
   },
   {
    "name": "amazon-textract-transformer-pipeline",
@@ -6244,7 +6204,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 22,
-   "rank": 206
+   "rank": 205
   },
   {
    "name": "table-transformer",
@@ -6274,7 +6234,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 22,
-   "rank": 207
+   "rank": 206
   },
   {
    "name": "rhubarb",
@@ -6300,7 +6260,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 22,
-   "rank": 208
+   "rank": 207
   },
   {
    "name": "engineering-drawing-extractor",
@@ -6330,7 +6290,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 22,
-   "rank": 209
+   "rank": 208
   },
   {
    "name": "ocrsegment",
@@ -6350,7 +6310,7 @@
    "topics": [],
    "category": "Layout & Structure",
    "momentum": 22,
-   "rank": 210
+   "rank": 209
   },
   {
    "name": "Checkbox-Detection",
@@ -6378,7 +6338,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 22,
-   "rank": 211
+   "rank": 210
   },
   {
    "name": "Snappy",
@@ -6418,7 +6378,7 @@
    ],
    "category": "VLM & Understanding",
    "momentum": 22,
-   "rank": 212
+   "rank": 211
   },
   {
    "name": "Churro",
@@ -6450,7 +6410,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 22,
-   "rank": 213
+   "rank": 212
   },
   {
    "name": "TreeStructure",
@@ -6470,7 +6430,7 @@
    "topics": [],
    "category": "Table Extraction",
    "momentum": 22,
-   "rank": 214
+   "rank": 213
   },
   {
    "name": "Layout2Graph",
@@ -6493,7 +6453,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 21,
-   "rank": 215
+   "rank": 214
   },
   {
    "name": "nanoindex",
@@ -6529,7 +6489,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 21,
-   "rank": 216
+   "rank": 215
   },
   {
    "name": "Visual-ERM",
@@ -6559,7 +6519,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 20,
-   "rank": 217
+   "rank": 216
   },
   {
    "name": "parsee-pdf-reader",
@@ -6583,7 +6543,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 20,
-   "rank": 218
+   "rank": 217
   },
   {
    "name": "pdf_table",
@@ -6612,7 +6572,7 @@
    ],
    "category": "Table Extraction",
    "momentum": 20,
-   "rank": 219
+   "rank": 218
   },
   {
    "name": "TableExtraction",
@@ -6637,7 +6597,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 20,
-   "rank": 220
+   "rank": 219
   },
   {
    "name": "DocSegTr",
@@ -6664,7 +6624,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 20,
-   "rank": 221
+   "rank": 220
   },
   {
    "name": "papercast",
@@ -6699,7 +6659,7 @@
    ],
    "category": "PDF Extraction",
    "momentum": 19,
-   "rank": 222
+   "rank": 221
   },
   {
    "name": "detectron2-publaynet",
@@ -6739,7 +6699,7 @@
    ],
    "category": "Layout & Structure",
    "momentum": 19,
-   "rank": 223
+   "rank": 222
   },
   {
    "name": "SelfDocSeg",
@@ -6764,7 +6724,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 18,
-   "rank": 224
+   "rank": 223
   },
   {
    "name": "TableExtractor-Advanced-PDF-Table-Extraction",
@@ -6790,7 +6750,7 @@
    ],
    "category": "OCR Engines",
    "momentum": 18,
-   "rank": 225
+   "rank": 224
   },
   {
    "name": "nordrassil",
@@ -6820,7 +6780,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 18,
-   "rank": 226
+   "rank": 225
   },
   {
    "name": "img2txt",
@@ -6848,7 +6808,7 @@
    ],
    "category": "Document Parsing",
    "momentum": 18,
-   "rank": 227
+   "rank": 226
   }
  ]
 }
