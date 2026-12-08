@@ -2,7 +2,7 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-06T18:53:26.927986+00:00
+Snapshot collected: 2026-12-08T00:03:43.258067+00:00
 Current catalog records: 226
 
 ## Sources and interpretation
@@ -22,8 +22,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 
 ## Current catalog sample
 
-- [opendatalab/MinerU](https://document.kymatalabs.com/p/opendatalab-mineru/) — Document Parsing
 - [PaddlePaddle/PaddleOCR](https://document.kymatalabs.com/p/paddlepaddle-paddleocr/) — OCR Engines
+- [opendatalab/MinerU](https://document.kymatalabs.com/p/opendatalab-mineru/) — Document Parsing
 - [tesseract-ocr/tesseract](https://document.kymatalabs.com/p/tesseract-ocr-tesseract/) — OCR Engines
 - [docling-project/docling](https://document.kymatalabs.com/p/docling-project-docling/) — Document Parsing
 - [datalab-to/marker](https://document.kymatalabs.com/p/datalab-to-marker/) — PDF Extraction
@@ -39,14 +39,14 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [datalab-to/chandra](https://document.kymatalabs.com/p/datalab-to-chandra/) — OCR Engines
 - [pymupdf/PyMuPDF](https://document.kymatalabs.com/p/pymupdf-pymupdf/) — Layout & Structure
 - [anbeime/skill](https://document.kymatalabs.com/p/anbeime-skill/) — Collections
-- [YaoFANGUK/video-subtitle-extractor](https://document.kymatalabs.com/p/yaofanguk-video-subtitle-extractor/) — Document Parsing
 - [xberg-io/xberg](https://document.kymatalabs.com/p/xberg-io-xberg/) — OCR Engines
-- [CVHub520/X-AnyLabeling](https://document.kymatalabs.com/p/cvhub520-x-anylabeling/) — Document Parsing
 - [RapidAI/RapidOCR](https://document.kymatalabs.com/p/rapidai-rapidocr/) — Collections
-- [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
-- [Zipstack/unstract](https://document.kymatalabs.com/p/zipstack-unstract/) — Document Parsing
 - [datalab-to/indra](https://document.kymatalabs.com/p/datalab-to-indra/) — OCR Engines
+- [CVHub520/X-AnyLabeling](https://document.kymatalabs.com/p/cvhub520-x-anylabeling/) — Document Parsing
+- [YaoFANGUK/video-subtitle-extractor](https://document.kymatalabs.com/p/yaofanguk-video-subtitle-extractor/) — Document Parsing
+- [Zipstack/unstract](https://document.kymatalabs.com/p/zipstack-unstract/) — Document Parsing
 - [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
+- [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
 - [mindee/doctr](https://document.kymatalabs.com/p/mindee-doctr/) — OCR Engines
 - [clusterzx/paperless-ai](https://document.kymatalabs.com/p/clusterzx-paperless-ai/) — OCR Engines
 - [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
@@ -57,11 +57,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
 - [FengZhenfei/carrel](https://document.kymatalabs.com/p/fengzhenfei-carrel/) — Document Parsing
-- [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
-- [pereiramei/pdf-forge-pro-5](https://document.kymatalabs.com/p/pereiramei-pdf-forge-pro-5/) — OCR Engines
+- [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
 - [microsoft/unilm](https://document.kymatalabs.com/p/microsoft-unilm/) — Document Parsing
+- [unjs/unpdf](https://document.kymatalabs.com/p/unjs-unpdf/) — PDF Extraction
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
