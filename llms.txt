@@ -2,8 +2,8 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-08T22:05:28.892521+00:00
-Current catalog records: 226
+Snapshot collected: 2026-12-10T01:07:29.156580+00:00
+Current catalog records: 227
 
 ## Sources and interpretation
 
@@ -40,28 +40,28 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [pymupdf/PyMuPDF](https://document.kymatalabs.com/p/pymupdf-pymupdf/) — Layout & Structure
 - [anbeime/skill](https://document.kymatalabs.com/p/anbeime-skill/) — Collections
 - [xberg-io/xberg](https://document.kymatalabs.com/p/xberg-io-xberg/) — OCR Engines
+- [YaoFANGUK/video-subtitle-extractor](https://document.kymatalabs.com/p/yaofanguk-video-subtitle-extractor/) — Document Parsing
 - [RapidAI/RapidOCR](https://document.kymatalabs.com/p/rapidai-rapidocr/) — Collections
+- [Zipstack/unstract](https://document.kymatalabs.com/p/zipstack-unstract/) — Document Parsing
 - [datalab-to/indra](https://document.kymatalabs.com/p/datalab-to-indra/) — OCR Engines
 - [CVHub520/X-AnyLabeling](https://document.kymatalabs.com/p/cvhub520-x-anylabeling/) — Document Parsing
-- [YaoFANGUK/video-subtitle-extractor](https://document.kymatalabs.com/p/yaofanguk-video-subtitle-extractor/) — Document Parsing
-- [Zipstack/unstract](https://document.kymatalabs.com/p/zipstack-unstract/) — Document Parsing
-- [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
 - [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
 - [mindee/doctr](https://document.kymatalabs.com/p/mindee-doctr/) — OCR Engines
 - [clusterzx/paperless-ai](https://document.kymatalabs.com/p/clusterzx-paperless-ai/) — OCR Engines
+- [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
 - [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
 - [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
 - [FB208/OpenBidKit_Yibiao](https://document.kymatalabs.com/p/fb208-openbidkit-yibiao/) — Document Parsing
 - [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
-- [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
 - [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
+- [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
+- [NanoNets/docext](https://document.kymatalabs.com/p/nanonets-docext/) — OCR Engines
 - [FengZhenfei/carrel](https://document.kymatalabs.com/p/fengzhenfei-carrel/) — Document Parsing
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
 - [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
-- [microsoft/unilm](https://document.kymatalabs.com/p/microsoft-unilm/) — Document Parsing
-- [unjs/unpdf](https://document.kymatalabs.com/p/unjs-unpdf/) — PDF Extraction
+- [NanoNets/docstrange](https://document.kymatalabs.com/p/nanonets-docstrange/) — OCR Engines
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
