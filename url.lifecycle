@@ -628,6 +628,29 @@
         }
       ],
       "evidence_sha256": "efe6a2d225b6d4dc83d387dbedb9ed63be854acc4138fb6901ba077815cf3cb5"
+    },
+    {
+      "slug": "compdf-derek-docslight",
+      "entity": "ComPDF-derek/docslight",
+      "canonical_url": "https://document.kymatalabs.com/p/compdf-derek-docslight/",
+      "repository": "https://github.com/ComPDF-derek/docslight",
+      "summary": "Publisher description of ComPDF-derek/docslight: Part of the KDAN ecosystem, DocSlight offers document parsing, OCR, and data extraction that turn PDFs, scans, images, and Office files into structured outputs for RAG pipelines, AI agents, and enterprise document automation. The saved 2026-12-11 catalog classified it under OCR Engines.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for OCR Engines work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T03:53:20.784446+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "67cdc684fb2da55a43d17d0be8a091ec7fe651df",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ComPDF-derek/docslight/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5e13d12f160318b98708af766753f08c3dea52d8c25184527d3344efdf0a066c",
+          "blob_sha": "6cd408fd46efd722f7fd5e6f2bd078991fa1cb05"
+        }
+      ],
+      "evidence_sha256": "5e13d12f160318b98708af766753f08c3dea52d8c25184527d3344efdf0a066c"
     }
   ],
   "retirements": [],
