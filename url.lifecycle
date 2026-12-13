@@ -651,6 +651,29 @@
         }
       ],
       "evidence_sha256": "5e13d12f160318b98708af766753f08c3dea52d8c25184527d3344efdf0a066c"
+    },
+    {
+      "slug": "papercast-dev-papercast",
+      "entity": "papercast-dev/papercast",
+      "canonical_url": "https://document.kymatalabs.com/p/papercast-dev-papercast/",
+      "repository": "https://github.com/papercast-dev/papercast",
+      "summary": "Publisher description of papercast-dev/papercast: A Python pipeline tool and plugin ecosystem for processing technical documents. Process papers from arXiv, SemanticScholar, PDF, with GROBID, LangChain, listen as podcast. Customize your own pipelines. The saved 2026-12-12 catalog classified it under PDF Extraction.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for PDF Extraction work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-12T03:44:47.935235+00:00",
+      "reviewed_on": "2026-12-13",
+      "last_successful_source_commit": "bfe0ad42c105aeb8114d0b6ff21e87ba6c04920f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-13 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/papercast-dev/papercast/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5db366eef416024e9503ed9514a96a0ae44dbf10dbaebcf5ca3c3aba3a7a1d81",
+          "blob_sha": "b30222ca40d0f7065a34550b40bf4619d1d775bd"
+        }
+      ],
+      "evidence_sha256": "5db366eef416024e9503ed9514a96a0ae44dbf10dbaebcf5ca3c3aba3a7a1d81"
     }
   ],
   "retirements": [],
