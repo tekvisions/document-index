@@ -2,7 +2,7 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T04:52:29.850191+00:00
+Snapshot collected: 2026-12-16T20:02:54.521641+00:00
 Current catalog records: 228
 
 ## Sources and interpretation
@@ -27,9 +27,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [docling-project/docling](https://document.kymatalabs.com/p/docling-project-docling/) — Document Parsing
 - [PaddlePaddle/PaddleOCR](https://document.kymatalabs.com/p/paddlepaddle-paddleocr/) — OCR Engines
 - [datalab-to/marker](https://document.kymatalabs.com/p/datalab-to-marker/) — PDF Extraction
+- [baidu/Unlimited-OCR](https://document.kymatalabs.com/p/baidu-unlimited-ocr/) — OCR Engines
 - [opendataloader-project/opendataloader-pdf](https://document.kymatalabs.com/p/opendataloader-project-opendataloader-pdf/) — PDF Extraction
 - [ocrmypdf/OCRmyPDF](https://document.kymatalabs.com/p/ocrmypdf-ocrmypdf/) — OCR Engines
-- [baidu/Unlimited-OCR](https://document.kymatalabs.com/p/baidu-unlimited-ocr/) — OCR Engines
 - [microsoft/unilm](https://document.kymatalabs.com/p/microsoft-unilm/) — Document Parsing
 - [datalab-to/surya](https://document.kymatalabs.com/p/datalab-to-surya/) — Table Extraction
 - [firecrawl/pdf-inspector](https://document.kymatalabs.com/p/firecrawl-pdf-inspector/) — PDF Extraction
