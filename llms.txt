@@ -2,7 +2,7 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-15T07:58:30.543303+00:00
+Snapshot collected: 2026-12-16T04:52:29.850191+00:00
 Current catalog records: 228
 
 ## Sources and interpretation
@@ -27,9 +27,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [docling-project/docling](https://document.kymatalabs.com/p/docling-project-docling/) — Document Parsing
 - [PaddlePaddle/PaddleOCR](https://document.kymatalabs.com/p/paddlepaddle-paddleocr/) — OCR Engines
 - [datalab-to/marker](https://document.kymatalabs.com/p/datalab-to-marker/) — PDF Extraction
-- [ocrmypdf/OCRmyPDF](https://document.kymatalabs.com/p/ocrmypdf-ocrmypdf/) — OCR Engines
 - [opendataloader-project/opendataloader-pdf](https://document.kymatalabs.com/p/opendataloader-project-opendataloader-pdf/) — PDF Extraction
+- [ocrmypdf/OCRmyPDF](https://document.kymatalabs.com/p/ocrmypdf-ocrmypdf/) — OCR Engines
 - [baidu/Unlimited-OCR](https://document.kymatalabs.com/p/baidu-unlimited-ocr/) — OCR Engines
+- [microsoft/unilm](https://document.kymatalabs.com/p/microsoft-unilm/) — Document Parsing
 - [datalab-to/surya](https://document.kymatalabs.com/p/datalab-to-surya/) — Table Extraction
 - [firecrawl/pdf-inspector](https://document.kymatalabs.com/p/firecrawl-pdf-inspector/) — PDF Extraction
 - [MODSetter/SurfSense](https://document.kymatalabs.com/p/modsetter-surfsense/) — Document Parsing
@@ -52,16 +53,15 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
 - [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
 - [FB208/OpenBidKit_Yibiao](https://document.kymatalabs.com/p/fb208-openbidkit-yibiao/) — Document Parsing
-- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
+- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
 - [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
-- [NanoNets/docext](https://document.kymatalabs.com/p/nanonets-docext/) — OCR Engines
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
+- [NanoNets/docext](https://document.kymatalabs.com/p/nanonets-docext/) — OCR Engines
 - [run-llama/llama_cloud_services](https://document.kymatalabs.com/p/run-llama-llama-cloud-services/) — Document Parsing
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
 - [NanoNets/docstrange](https://document.kymatalabs.com/p/nanonets-docstrange/) — OCR Engines
-- [unjs/unpdf](https://document.kymatalabs.com/p/unjs-unpdf/) — PDF Extraction
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
