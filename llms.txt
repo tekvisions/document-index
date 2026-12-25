@@ -2,8 +2,8 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-24T17:27:44.150251+00:00
-Current catalog records: 230
+Snapshot collected: 2026-12-25T17:24:26.267258+00:00
+Current catalog records: 231
 
 ## Sources and interpretation
 
@@ -50,17 +50,17 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Guyungy/damaihelper](https://document.kymatalabs.com/p/guyungy-damaihelper/) — OCR Engines
 - [Layout-Parser/layout-parser](https://document.kymatalabs.com/p/layout-parser-layout-parser/) — Document Parsing
 - [YaoFANGUK/video-subtitle-extractor](https://document.kymatalabs.com/p/yaofanguk-video-subtitle-extractor/) — Document Parsing
-- [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
 - [FB208/OpenBidKit_Yibiao](https://document.kymatalabs.com/p/fb208-openbidkit-yibiao/) — Document Parsing
-- [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
+- [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
 - [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
 - [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
-- [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
+- [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
 - [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
 - [LaoFeng-mouse/flyingmouse-format](https://document.kymatalabs.com/p/laofeng-mouse-flyingmouse-format/) — OCR Engines
+- [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
 - [arbazsiddiqui/pagecleave](https://document.kymatalabs.com/p/arbazsiddiqui-pagecleave/) — Document Parsing
 
 <!-- Kymata discovery capabilities -->

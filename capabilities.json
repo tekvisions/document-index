@@ -42,8 +42,8 @@
   "mission": "Kymata Labs makes open-source AI tools, models and infrastructure easier to understand through focused, source-backed indexes. We publish dated source signals, explain ranking methods and limitations, and separate advertising from ranking and inclusion.",
   "scope": "Explore document parsing, extraction, OCR and knowledge workflows.",
   "snapshot": {
-    "collected_at": "2026-12-24T17:27:44.150251+00:00",
-    "records_in_saved_snapshot": 230,
+    "collected_at": "2026-12-25T17:24:26.267258+00:00",
+    "records_in_saved_snapshot": 231,
     "coverage": "focused source selection; not an exhaustive census of the ecosystem"
   },
   "capabilities": [
