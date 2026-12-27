@@ -2,7 +2,7 @@
 
 > The Document Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-26T16:40:23.526575+00:00
+Snapshot collected: 2026-12-27T17:07:29.145955+00:00
 Current catalog records: 232
 
 ## Sources and interpretation
@@ -44,8 +44,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [RapidAI/RapidOCR](https://document.kymatalabs.com/p/rapidai-rapidocr/) — Collections
 - [Zipstack/unstract](https://document.kymatalabs.com/p/zipstack-unstract/) — Document Parsing
 - [JaidedAI/EasyOCR](https://document.kymatalabs.com/p/jaidedai-easyocr/) — OCR Engines
-- [mindee/doctr](https://document.kymatalabs.com/p/mindee-doctr/) — OCR Engines
 - [clusterzx/paperless-ai](https://document.kymatalabs.com/p/clusterzx-paperless-ai/) — OCR Engines
+- [mindee/doctr](https://document.kymatalabs.com/p/mindee-doctr/) — OCR Engines
 - [Guyungy/damaihelper](https://document.kymatalabs.com/p/guyungy-damaihelper/) — OCR Engines
 - [Layout-Parser/layout-parser](https://document.kymatalabs.com/p/layout-parser-layout-parser/) — Document Parsing
 - [datalab-to/indra](https://document.kymatalabs.com/p/datalab-to-indra/) — OCR Engines
@@ -53,14 +53,14 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [FB208/OpenBidKit_Yibiao](https://document.kymatalabs.com/p/fb208-openbidkit-yibiao/) — Document Parsing
 - [jsvine/pdfplumber](https://document.kymatalabs.com/p/jsvine-pdfplumber/) — PDF Extraction
 - [liustack/modlens](https://document.kymatalabs.com/p/liustack-modlens/) — OCR Engines
-- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [jev-chat/jev-chat-jarvis](https://document.kymatalabs.com/p/jev-chat-jev-chat-jarvis/) — Document Parsing
+- [deepdoctection/deepdoctection](https://document.kymatalabs.com/p/deepdoctection-deepdoctection/) — Document Parsing
 - [UglyToad/PdfPig](https://document.kymatalabs.com/p/uglytoad-pdfpig/) — PDF Extraction
 - [modesty/pdf2json](https://document.kymatalabs.com/p/modesty-pdf2json/) — PDF Extraction
-- [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
 - [shcherbak-ai/contextgem](https://document.kymatalabs.com/p/shcherbak-ai-contextgem/) — Document Parsing
 - [run-llama/semtools](https://document.kymatalabs.com/p/run-llama-semtools/) — Document Parsing
 - [Yuliang-Liu/MonkeyOCR](https://document.kymatalabs.com/p/yuliang-liu-monkeyocr/) — Document Parsing
+- [SoMarkAI/OXR](https://document.kymatalabs.com/p/somarkai-oxr/) — Document Parsing
 - [jitOffice/pdf-lite](https://document.kymatalabs.com/p/jitoffice-pdf-lite/) — PDF Extraction
 
 <!-- Kymata discovery capabilities -->
